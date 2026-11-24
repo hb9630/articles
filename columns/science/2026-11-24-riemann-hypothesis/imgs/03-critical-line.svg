@@ -2,7 +2,7 @@
   <rect width="900" height="540" fill="#FFFFFF"/>
 
   <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">所有的零点，都落在这条线上？</text>
-  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">黎曼猜想说：零点全在正中央这条线上。✕ 为前六个非平凡零点的真实位置</text>
+  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">黎曼猜想说：零点全在正中央这条线上。✕ 为前六个零点的真实位置</text>
 
   <!-- 临界带阴影：Re 0~1 映射到 x 170~570 -->
   <rect x="170" y="110" width="400" height="320" fill="#F3F7FB"/>
@@ -29,16 +29,15 @@
     <text x="388" y="171">32.94</text><text x="388" y="139">37.01</text>
   </g>
 
-  <!-- 极点 s=1：x=570 -->
-  <circle cx="570" cy="430" r="8" fill="#FFFFFF" stroke="#E8842C" stroke-width="2.5"/>
-  <text x="590" y="424" font-size="13" fill="#E8842C">s = 1 极点（禁区）</text>
+  <!-- 竖带边界标注 -->
+  <line x1="570" y1="424" x2="570" y2="436" stroke="#C7CFD8" stroke-width="1.5"/>
 
   <!-- 轴刻度 -->
   <g font-size="13" fill="#8A94A0" text-anchor="middle">
     <text x="170" y="454">0</text><text x="370" y="454" fill="#2F6FB5" font-weight="700">1/2</text><text x="570" y="454">1</text>
   </g>
-  <text x="460" y="484" text-anchor="middle" font-size="14" fill="#8A94A0">实部 Re(s)</text>
-  <text x="152" y="100" text-anchor="end" font-size="14" fill="#8A94A0">虚部 Im(s)</text>
+  <text x="460" y="484" text-anchor="middle" font-size="14" fill="#8A94A0">横坐标</text>
+  <text x="152" y="100" text-anchor="end" font-size="14" fill="#8A94A0">纵坐标</text>
 
   <!-- 右侧说明 -->
   <rect x="600" y="130" width="240" height="150" rx="8" fill="#FFFFFF" stroke="#D5E3F2" stroke-width="1.5"/>

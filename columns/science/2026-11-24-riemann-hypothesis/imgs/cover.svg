@@ -37,7 +37,7 @@
 
   <!-- 右卡片：临界线 -->
   <rect x="500" y="146" width="330" height="200" rx="12" fill="#FFFFFF" stroke="#CFE1F5" stroke-width="1.5"/>
-  <text x="665" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#2F6FB5">ζ 函数的零点位置</text>
+  <text x="665" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#2F6FB5">一个函数的零点们</text>
   <line x1="665" y1="196" x2="665" y2="322" stroke="#2F6FB5" stroke-width="2.5" stroke-dasharray="7 5"/>
   <g stroke="#D9534F" stroke-width="3" stroke-linecap="round">
     <path d="M 657 216 l 16 16 M 673 216 l -16 16"/>
@@ -46,7 +46,7 @@
     <path d="M 657 300 l 16 16 M 673 300 l -16 16"/>
   </g>
   <text x="620" y="222" text-anchor="end" font-size="12" fill="#8A94A0">1/2</text>
-  <text x="665" y="344" text-anchor="middle" font-size="13" fill="#2F6FB5" font-weight="600">全部落在实部 = 1/2 这条线上？</text>
+  <text x="665" y="344" text-anchor="middle" font-size="13" fill="#2F6FB5" font-weight="600">全部落在横坐标 = 1/2 的竖线上？</text>
 
   <text x="450" y="372" text-anchor="middle" font-size="14" fill="#8A94A0">1859 年提出，克雷研究所悬赏 100 万美元</text>
 </svg>

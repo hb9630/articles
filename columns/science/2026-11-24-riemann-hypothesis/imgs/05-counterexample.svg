@@ -37,5 +37,5 @@
   <text x="720" y="330" text-anchor="middle" font-size="13" fill="#D9534F" font-weight="600">第一个反例，可能蹲在这里</text>
 
   <text x="450" y="480" text-anchor="middle" font-size="14" fill="#3B4A5A">前车之鉴：π(x) 与 Li(x) 在 10³¹⁷ 以内一直分不出胜负，人人以为永远如此</text>
-  <text x="450" y="505" text-anchor="middle" font-size="14" fill="#8A94A0">利特尔伍德（1914）证明：两者会互换大小无穷多次——数学不接受归纳，这题必须证</text>
+  <text x="450" y="505" text-anchor="middle" font-size="14" fill="#8A94A0">利特尔伍德（1914）证明：两者会互换大小无穷多次——数学不接受归纳，这道题必须拿出证明</text>
 </svg>
