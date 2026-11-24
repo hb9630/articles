@@ -61,6 +61,7 @@ coverImage: imgs/cover.svg
 3. **写作**：按模板结构展开，status: draft
 4. **配图**：按需调用 baoyu-article-illustrator 技能，图存入该文 `imgs/`
 5. **定稿**：status 改为 ready，视情况在 topics.md 勾掉该题
+6. **提交**：commit 并 push 到 `git@big2:repository/posts.git`（main 分支）
 
 ## 文风要求（沿用已发文章的基线）
 
