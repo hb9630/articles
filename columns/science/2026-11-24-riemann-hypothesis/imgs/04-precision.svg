@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="900" height="540" fill="#FFFFFF"/>
+
+  <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">零点守不守规矩，差一个量级</text>
+  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">用理论估计「不超过 x 的素数个数」，误差能压多小，由零点位置决定</text>
+
+  <!-- 左靶：大致齐 -->
+  <text x="240" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#E8842C">已知结果：「大致齐」</text>
+  <g fill="none" stroke="#E3E7EC" stroke-width="2">
+    <circle cx="240" cy="300" r="120"/><circle cx="240" cy="300" r="85"/><circle cx="240" cy="300" r="50"/>
+  </g>
+  <circle cx="240" cy="300" r="16" fill="#D9534F"/>
+  <g fill="#E8842C" stroke="#FFFFFF" stroke-width="1.5">
+    <circle cx="196" cy="248" r="8"/><circle cx="292" cy="262" r="8"/><circle cx="316" cy="330" r="8"/>
+    <circle cx="252" cy="216" r="8"/><circle cx="176" cy="330" r="8"/><circle cx="272" cy="384" r="8"/>
+    <circle cx="208" cy="362" r="8"/><circle cx="330" cy="288" r="8"/>
+  </g>
+  <text x="240" y="468" text-anchor="middle" font-size="14" fill="#8A94A0">素数定理（1896）：估身高，一米七上下</text>
+
+  <!-- 右靶：毫米级 -->
+  <text x="660" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#2E9E6B">黎曼猜想成立：「毫米级」</text>
+  <g fill="none" stroke="#E3E7EC" stroke-width="2">
+    <circle cx="660" cy="300" r="120"/><circle cx="660" cy="300" r="85"/><circle cx="660" cy="300" r="50"/>
+  </g>
+  <circle cx="660" cy="300" r="16" fill="#D9534F"/>
+  <g fill="#2E9E6B" stroke="#FFFFFF" stroke-width="1.5">
+    <circle cx="652" cy="294" r="7"/><circle cx="668" cy="304" r="7"/><circle cx="658" cy="310" r="7"/>
+    <circle cx="665" cy="290" r="7"/><circle cx="650" cy="305" r="7"/>
+  </g>
+  <text x="660" y="468" text-anchor="middle" font-size="14" fill="#8A94A0">误差压到理论极限：量到毫米</text>
+
+  <!-- 中间箭头 -->
+  <path d="M 420 300 h 52 m -12 -10 l 12 10 l -12 10" fill="none" stroke="#8A94A0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="450" y="278" text-anchor="middle" font-size="13" fill="#8A94A0">零点越靠近 1/2 线</text>
+
+  <text x="450" y="515" text-anchor="middle" font-size="14" fill="#8A94A0">一百多年来数以千计的定理以「若黎曼猜想成立」为前提——它是数论大厦的承重墙</text>
+</svg>

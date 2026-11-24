@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="900" height="540" fill="#FFFFFF"/>
+
+  <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">所有的零点，都落在这条线上？</text>
+  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">黎曼猜想（1859）· 克雷研究所悬赏 100 万美元 · ✕ 为 ζ 函数前六个非平凡零点的真实位置</text>
+
+  <!-- 临界带阴影：Re 0~1 映射到 x 170~570 -->
+  <rect x="170" y="110" width="400" height="320" fill="#F3F7FB"/>
+
+  <!-- 坐标轴 -->
+  <line x1="170" y1="430" x2="740" y2="430" stroke="#C7CFD8" stroke-width="1.5"/>
+  <line x1="170" y1="430" x2="170" y2="105" stroke="#C7CFD8" stroke-width="1.5"/>
+
+  <!-- 临界线 Re=1/2：x = 170 + 0.5*(400) = 370 -->
+  <line x1="370" y1="110" x2="370" y2="430" stroke="#2F6FB5" stroke-width="3" stroke-dasharray="8 6"/>
+
+  <!-- 零点：Im 映射 y = 430 - 8*Im -->
+  <g stroke="#D9534F" stroke-width="3.5" stroke-linecap="round">
+    <path d="M 361 317 l 18 18 M 379 317 l -18 18"/>
+    <path d="M 361 262 l 18 18 M 379 262 l -18 18"/>
+    <path d="M 361 230 l 18 18 M 379 230 l -18 18"/>
+    <path d="M 361 187 l 18 18 M 379 187 l -18 18"/>
+    <path d="M 361 166 l 18 18 M 379 166 l -18 18"/>
+    <path d="M 361 134 l 18 18 M 379 134 l -18 18"/>
+  </g>
+  <g font-size="12" fill="#D9534F" text-anchor="start">
+    <text x="388" y="322">14.13</text><text x="388" y="267">21.02</text>
+    <text x="388" y="235">25.01</text><text x="388" y="192">30.42</text>
+    <text x="388" y="171">32.94</text><text x="388" y="139">37.01</text>
+  </g>
+
+  <!-- 极点 s=1：x=570 -->
+  <circle cx="570" cy="430" r="8" fill="#FFFFFF" stroke="#E8842C" stroke-width="2.5"/>
+  <text x="590" y="424" font-size="13" fill="#E8842C">s = 1 极点（禁区）</text>
+
+  <!-- 轴刻度 -->
+  <g font-size="13" fill="#8A94A0" text-anchor="middle">
+    <text x="170" y="454">0</text><text x="370" y="454" fill="#2F6FB5" font-weight="700">1/2</text><text x="570" y="454">1</text>
+  </g>
+  <text x="460" y="484" text-anchor="middle" font-size="14" fill="#8A94A0">实部 Re(s)</text>
+  <text x="152" y="100" text-anchor="end" font-size="14" fill="#8A94A0">虚部 Im(s)</text>
+
+  <!-- 右侧说明 -->
+  <rect x="600" y="130" width="240" height="150" rx="8" fill="#FFFFFF" stroke="#D5E3F2" stroke-width="1.5"/>
+  <text x="622" y="162" font-size="14" fill="#3B4A5A" font-weight="600">可以证明：</text>
+  <text x="622" y="188" font-size="14" fill="#3B4A5A">零点全在 0 与 1 之间的</text>
+  <text x="622" y="210" font-size="14" fill="#3B4A5A">「临界带」里（阴影区）</text>
+  <text x="622" y="244" font-size="14" fill="#2F6FB5" font-weight="600">黎曼：不但在带里，</text>
+  <text x="622" y="266" font-size="14" fill="#2F6FB5" font-weight="600">而且全在正中央这条线上</text>
+
+  <text x="450" y="515" text-anchor="middle" font-size="14" fill="#8A94A0">已被验证：前 3 万亿+ 个零点，无一例外</text>
+</svg>
