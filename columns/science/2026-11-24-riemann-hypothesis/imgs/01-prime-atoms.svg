@@ -2,7 +2,7 @@
   <rect width="900" height="540" fill="#FFFFFF"/>
 
   <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">素数：整数的「原子」</text>
-  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">任何大于 1 的整数，都唯一地拆成一串素数——就像分子拆成原子</text>
+  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">任何大于 1 的整数，都唯一地拆成一串素数</text>
 
   <!-- 分解 1：12 -->
   <text x="260" y="150" text-anchor="middle" font-size="26" font-weight="700" fill="#2B3A4A">12</text>
@@ -26,12 +26,34 @@
   <circle cx="508" cy="272" r="28" fill="#FBEAE9" stroke="#D9534F" stroke-width="2"/>
   <text x="508" y="279" text-anchor="middle" font-size="18" font-weight="700" fill="#D9534F">13</text>
 
-  <!-- 地基 -->
-  <text x="450" y="360" text-anchor="middle" font-size="16" font-weight="600" fill="#2B3A4A">现代密码学，一层层建在素数规律上</text>
-  <rect x="170" y="378" width="560" height="40" rx="6" fill="#F3F7FB" stroke="#B9C6D2" stroke-width="1.5"/>
-  <text x="450" y="403" text-anchor="middle" font-size="15" fill="#3B4A5A">网上支付 · 加密通信（拆不开的大数）</text>
-  <rect x="170" y="424" width="560" height="40" rx="6" fill="#E9F6EF" stroke="#9FD4B8" stroke-width="1.5"/>
-  <text x="450" y="449" text-anchor="middle" font-size="15" fill="#2E9E6B">大数分解的困难性</text>
-  <rect x="170" y="470" width="560" height="40" rx="6" fill="#2B3A4A"/>
-  <text x="450" y="495" text-anchor="middle" font-size="15" fill="#FFFFFF">素数的分布规律</text>
+  <!-- 素数周期表 -->
+  <text x="450" y="360" text-anchor="middle" font-size="16" font-weight="600" fill="#2B3A4A">整数的「元素周期表」：所有整数都由这些原子拼成</text>
+  <g font-size="20" font-weight="700" text-anchor="middle">
+    <rect x="150" y="382" width="90" height="56" rx="8" fill="#EAF2FB" stroke="#3B82C4" stroke-width="2"/>
+    <text x="195" y="418" fill="#3B82C4">2</text>
+    <rect x="250" y="382" width="90" height="56" rx="8" fill="#E9F6EF" stroke="#2E9E6B" stroke-width="2"/>
+    <text x="295" y="418" fill="#2E9E6B">3</text>
+    <rect x="350" y="382" width="90" height="56" rx="8" fill="#FCF1E3" stroke="#E8842C" stroke-width="2"/>
+    <text x="395" y="418" fill="#E8842C">5</text>
+    <rect x="450" y="382" width="90" height="56" rx="8" fill="#FBEAE9" stroke="#D9534F" stroke-width="2"/>
+    <text x="495" y="418" fill="#D9534F">7</text>
+    <rect x="550" y="382" width="90" height="56" rx="8" fill="#F0EBF7" stroke="#7E6BB5" stroke-width="2"/>
+    <text x="595" y="418" fill="#7E6BB5">11</text>
+    <rect x="650" y="382" width="90" height="56" rx="8" fill="#E8F5F6" stroke="#3A9BA8" stroke-width="2"/>
+    <text x="695" y="418" fill="#3A9BA8">13</text>
+    <rect x="150" y="446" width="90" height="56" rx="8" fill="#EAF2FB" stroke="#3B82C4" stroke-width="2"/>
+    <text x="195" y="482" fill="#3B82C4">17</text>
+    <rect x="250" y="446" width="90" height="56" rx="8" fill="#E9F6EF" stroke="#2E9E6B" stroke-width="2"/>
+    <text x="295" y="482" fill="#2E9E6B">19</text>
+    <rect x="350" y="446" width="90" height="56" rx="8" fill="#FCF1E3" stroke="#E8842C" stroke-width="2"/>
+    <text x="395" y="482" fill="#E8842C">23</text>
+    <rect x="450" y="446" width="90" height="56" rx="8" fill="#FBEAE9" stroke="#D9534F" stroke-width="2"/>
+    <text x="495" y="482" fill="#D9534F">29</text>
+    <rect x="550" y="446" width="90" height="56" rx="8" fill="#F0EBF7" stroke="#7E6BB5" stroke-width="2"/>
+    <text x="595" y="482" fill="#7E6BB5">31</text>
+    <rect x="650" y="446" width="90" height="56" rx="8" fill="#FFFFFF" stroke="#C7CFD8" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="695" y="482" fill="#8A94A0">…</text>
+  </g>
+  <text x="790" y="480" font-size="13" fill="#8A94A0">这张表</text>
+  <text x="790" y="498" font-size="13" fill="#8A94A0">无穷长</text>
 </svg>
