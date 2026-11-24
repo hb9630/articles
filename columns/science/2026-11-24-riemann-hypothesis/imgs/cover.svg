@@ -2,7 +2,7 @@
   <rect width="900" height="383" fill="#F7F8FA"/>
 
   <text x="450" y="74" text-anchor="middle" font-size="32" font-weight="700" fill="#2B3A4A">被证明的黎曼猜想是什么？</text>
-  <text x="450" y="106" text-anchor="middle" font-size="15" fill="#8A94A0">一道悬赏 100 万美元的题 · 悬了 167 年</text>
+  <text x="450" y="106" text-anchor="middle" font-size="15" fill="#8A94A0">一道悬了 167 年的数学题</text>
   <line x1="150" y1="128" x2="750" y2="128" stroke="#E3E7EC" stroke-width="1"/>
 
   <!-- 左卡片：素数数轴 -->
@@ -48,5 +48,5 @@
   <text x="620" y="222" text-anchor="end" font-size="12" fill="#8A94A0">1/2</text>
   <text x="665" y="344" text-anchor="middle" font-size="13" fill="#2F6FB5" font-weight="600">全部落在实部 = 1/2 这条线上？</text>
 
-  <text x="450" y="372" text-anchor="middle" font-size="14" fill="#8A94A0">1859 年提出 · 千禧年七大难题中唯一同时上榜希尔伯特二十三问 · 克雷研究所悬赏 $1,000,000</text>
+  <text x="450" y="372" text-anchor="middle" font-size="14" fill="#8A94A0">1859 年提出，克雷研究所悬赏 100 万美元</text>
 </svg>

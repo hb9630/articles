@@ -2,7 +2,7 @@
   <rect width="900" height="540" fill="#FFFFFF"/>
 
   <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">所有的零点，都落在这条线上？</text>
-  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">黎曼猜想（1859）· 克雷研究所悬赏 100 万美元 · ✕ 为 ζ 函数前六个非平凡零点的真实位置</text>
+  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">黎曼猜想说：零点全在正中央这条线上。✕ 为前六个非平凡零点的真实位置</text>
 
   <!-- 临界带阴影：Re 0~1 映射到 x 170~570 -->
   <rect x="170" y="110" width="400" height="320" fill="#F3F7FB"/>
