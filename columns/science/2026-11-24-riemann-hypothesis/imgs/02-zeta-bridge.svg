@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
   <rect width="900" height="540" fill="#FFFFFF"/>
 
-  <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">ζ 函数：素数的心电图</text>
-  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">级数与素数乘积，是一枚硬币的两面（欧拉乘积）</text>
+  <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">加法机器 = 素数口袋的连乘</text>
+  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">欧拉发现：全体数的倒数之和，恰好等于全体素数连乘</text>
 
-  <!-- 左框：级数 -->
+  <!-- 左框：加法机器 -->
   <rect x="80" y="120" width="320" height="120" rx="10" fill="#F7FAFD" stroke="#B9C6D2" stroke-width="1.5"/>
   <text x="240" y="168" text-anchor="middle" font-size="22" fill="#3B4A5A">ζ(s) = 1 + <tspan fill="#3B82C4">1/2ˢ</tspan> + <tspan fill="#2E9E6B">1/3ˢ</tspan> + <tspan fill="#E8842C">1/4ˢ</tspan> + …</text>
   <text x="240" y="212" text-anchor="middle" font-size="14" fill="#8A94A0">整个式子里没有一个素数</text>
@@ -12,19 +12,31 @@
   <!-- 等号 -->
   <text x="450" y="188" text-anchor="middle" font-size="34" font-weight="700" fill="#2B3A4A">=</text>
 
-  <!-- 右框：素数筛法 -->
+  <!-- 右框：口袋连乘 -->
   <rect x="500" y="120" width="320" height="120" rx="10" fill="#F7FCF9" stroke="#9FD4B8" stroke-width="1.5"/>
-  <text x="660" y="150" text-anchor="middle" font-size="15" fill="#3B4A5A">每个素数一家，全部连乘：</text>
-  <text x="660" y="180" text-anchor="middle" font-size="16" fill="#3B4A5A"><tspan fill="#3B82C4">(1+½+¼+…)</tspan> × <tspan fill="#2E9E6B">(1+⅓+⅑+…)</tspan> × <tspan fill="#D9534F">(1+⅕+…)</tspan> × …</text>
-  <text x="660" y="212" text-anchor="middle" font-size="14" fill="#8A94A0">素数的倍数被一家家筛掉——正是筛素数的筛法</text>
+  <text x="660" y="150" text-anchor="middle" font-size="15" fill="#3B4A5A">每个素数一个口袋，全部连乘：</text>
+  <text x="660" y="182" text-anchor="middle" font-size="17" fill="#3B4A5A"><tspan fill="#3B82C4">(1+½+¼+…)</tspan> × <tspan fill="#2E9E6B">(1+⅓+⅑+…)</tspan> × <tspan fill="#D9534F">(1+⅕+…)</tspan> × …</text>
+  <text x="660" y="214" text-anchor="middle" font-size="14" fill="#8A94A0">2 占一个口袋、3 占一个、5 占一个……</text>
 
-  <!-- 心电图 -->
-  <text x="450" y="296" text-anchor="middle" font-size="16" font-weight="600" fill="#2B3A4A">这头怎么跳，素数那头就怎么分布</text>
-  <path d="M 100 380 L 180 380 L 195 380 L 210 330 L 228 430 L 243 380 L 320 380 L 335 380 L 350 330 L 368 430 L 383 380 L 460 380 L 475 380 L 490 330 L 508 430 L 523 380 L 600 380 L 615 380 L 630 330 L 648 430 L 663 380 L 800 380"
-        fill="none" stroke="#2E9E6B" stroke-width="3" stroke-linejoin="round"/>
-  <line x1="90" y1="380" x2="810" y2="380" stroke="#E3E7EC" stroke-width="1"/>
-  <text x="100" y="446" font-size="14" fill="#8A94A0">机器这头怎么跳</text>
-  <text x="800" y="446" text-anchor="end" font-size="14" fill="#8A94A0">素数那头（分布的精度）</text>
+  <!-- 下半：1/12 拼装 -->
+  <text x="450" y="290" text-anchor="middle" font-size="16" font-weight="600" fill="#2B3A4A">为什么相等？看 1/12 怎么拼出来（12 = 2×2×3）</text>
 
-  <text x="450" y="505" text-anchor="middle" font-size="14" fill="#8A94A0">欧拉手里的心电图只在 s &gt; 1 一小段有读数——黎曼把整张图补到了几乎整个复平面</text>
+  <g font-size="14">
+    <rect x="90" y="310" width="230" height="72" rx="8" fill="#F7FAFD" stroke="#3B82C4" stroke-width="1.5"/>
+    <text x="110" y="336" fill="#2B3A4A">2 的口袋</text>
+    <text x="110" y="366" fill="#3B4A5A">1 + ½ + <tspan font-weight="700" fill="#D9534F">¼</tspan> + ⅛ + …</text>
+
+    <rect x="335" y="310" width="230" height="72" rx="8" fill="#F7FAFD" stroke="#2E9E6B" stroke-width="1.5"/>
+    <text x="355" y="336" fill="#2B3A4A">3 的口袋</text>
+    <text x="355" y="366" fill="#3B4A5A">1 + <tspan font-weight="700" fill="#D9534F">⅓</tspan> + ⅑ + …</text>
+
+    <rect x="580" y="310" width="230" height="72" rx="8" fill="#F7FAFD" stroke="#D9534F" stroke-width="1.5"/>
+    <text x="600" y="336" fill="#2B3A4A">5 的口袋</text>
+    <text x="600" y="366" fill="#3B4A5A">挑 <tspan font-weight="700" fill="#D9534F">1</tspan>，其余口袋也各挑 1</text>
+  </g>
+
+  <text x="450" y="430" text-anchor="middle" font-size="22" font-weight="700" fill="#2B3A4A">¼ × ⅓ × 1 = <tspan fill="#D9534F">1/12</tspan></text>
+
+  <text x="450" y="480" text-anchor="middle" font-size="14" fill="#3B4A5A">每个数只有一种拆成素数的办法（原子！），</text>
+  <text x="450" y="505" text-anchor="middle" font-size="14" fill="#8A94A0">所以连乘展开时，1/2、1/3、1/4……每一项都恰好被挑出来一次——不多，不少</text>
 </svg>
