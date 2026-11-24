@@ -1,5 +1,5 @@
 ---
-title: 黎曼猜想：一道悬赏百万美元的题，悬了 167 年
+title: 被证明的黎曼猜想是什么？
 slug: riemann-hypothesis
 date: 2026-11-24
 column: science
@@ -10,7 +10,7 @@ description: 素数想出现在哪就出现在哪？1859 年，黎曼指出它�
 coverImage: imgs/cover.svg
 ---
 
-# 黎曼猜想：一道悬赏百万美元的题，悬了 167 年
+# 被证明的黎曼猜想是什么？
 
 2、3、5、7、11、13、17、19、23……
 

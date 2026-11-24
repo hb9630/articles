@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
   <rect width="900" height="383" fill="#F7F8FA"/>
 
-  <text x="450" y="74" text-anchor="middle" font-size="34" font-weight="700" fill="#2B3A4A">黎曼猜想</text>
+  <text x="450" y="74" text-anchor="middle" font-size="32" font-weight="700" fill="#2B3A4A">被证明的黎曼猜想是什么？</text>
   <text x="450" y="106" text-anchor="middle" font-size="15" fill="#8A94A0">一道悬赏 100 万美元的题 · 悬了 167 年</text>
   <line x1="150" y1="128" x2="750" y2="128" stroke="#E3E7EC" stroke-width="1"/>
 
