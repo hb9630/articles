@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="900" height="520" fill="#FFFFFF"/>
+
+  <text x="450" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">同一个 11 月，两项进展</text>
+
+  <!-- 左面板：数学 -->
+  <rect x="50" y="85" width="380" height="395" rx="12" fill="#F2FAF5" stroke="#D5EEDF" stroke-width="1.5"/>
+  <text x="240" y="120" text-anchor="middle" font-size="17" font-weight="700" fill="#2E9E6B">数学 · 提出于 1859 年</text>
+
+  <!-- 试卷图形 -->
+  <rect x="160" y="145" width="160" height="130" rx="4" fill="#FFFFFF" stroke="#B7C2CC" stroke-width="1.5"/>
+  <line x1="178" y1="176" x2="292" y2="176" stroke="#C9D2DA" stroke-width="3" stroke-linecap="round"/>
+  <line x1="178" y1="198" x2="292" y2="198" stroke="#C9D2DA" stroke-width="3" stroke-linecap="round"/>
+  <line x1="178" y1="220" x2="236" y2="220" stroke="#C9D2DA" stroke-width="3" stroke-linecap="round"/>
+  <text x="240" y="252" text-anchor="middle" font-size="12" fill="#8A94A0">ζ(s) = 0（1700 万行）</text>
+  <path d="M 236 262 l 9 9 l 17 -19" fill="none" stroke="#2E9E6B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 左要点 -->
+  <text x="240" y="315" text-anchor="middle" font-size="15" fill="#2B3A4A">证明 1700 万行，人读不完</text>
+  <text x="240" y="345" text-anchor="middle" font-size="15" fill="#2B3A4A">机器一夜检查三道，全过</text>
+  <text x="240" y="380" text-anchor="middle" font-size="15" font-weight="700" fill="#2E9E6B">验证，由机器完成</text>
+  <text x="240" y="440" text-anchor="middle" font-size="13" fill="#8A94A0">黎曼猜想，2026 年 11 月</text>
+
+  <!-- 右面板：工程 -->
+  <rect x="470" y="85" width="380" height="395" rx="12" fill="#FDF5EE" stroke="#F3DFC8" stroke-width="1.5"/>
+  <text x="660" y="120" text-anchor="middle" font-size="17" font-weight="700" fill="#D9822B">工程 · 真实世界</text>
+
+  <!-- 图纸图形 -->
+  <rect x="575" y="145" width="170" height="130" rx="4" fill="#F3F7FB" stroke="#B9C6D2" stroke-width="1.5"/>
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="605" y1="150" x2="605" y2="270"/><line x1="637" y1="150" x2="637" y2="270"/>
+    <line x1="669" y1="150" x2="669" y2="270"/><line x1="701" y1="150" x2="701" y2="270"/>
+    <line x1="580" y1="180" x2="740" y2="180"/><line x1="580" y1="240" x2="740" y2="240"/>
+  </g>
+  <!-- 工字钢梁（截面轮廓） -->
+  <g fill="#6B7684">
+    <rect x="585" y="156" width="150" height="6"/>
+    <rect x="655" y="162" width="10" height="16"/>
+    <rect x="585" y="178" width="150" height="6"/>
+  </g>
+  <text x="700" y="150" font-size="10" fill="#6B7684">钢梁</text>
+  <!-- 风管（带法兰） -->
+  <rect x="595" y="196" width="105" height="15" rx="3" fill="#E6EDF3" stroke="#9AA7B4" stroke-width="1.5"/>
+  <line x1="598" y1="194" x2="598" y2="213" stroke="#9AA7B4" stroke-width="2.5"/>
+  <line x1="697" y1="194" x2="697" y2="213" stroke="#9AA7B4" stroke-width="2.5"/>
+  <text x="575" y="192" font-size="10" fill="#9AA7B4">风管</text>
+  <!-- 水管（加粗） -->
+  <polyline points="625,228 625,254 700,254 700,230" fill="none" stroke="#2F80ED" stroke-width="5"/>
+  <text x="703" y="250" font-size="10" fill="#2F80ED">水管</text>
+  <path d="M 650 232 l 12 12 M 662 232 l -12 12" stroke="#D9534F" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- 右要点 -->
+  <text x="660" y="315" text-anchor="middle" font-size="15" fill="#2B3A4A">104 个喷淋头，7 张图纸</text>
+  <text x="660" y="345" text-anchor="middle" font-size="15" fill="#2B3A4A">顶尖 AI 得分不到一半</text>
+  <text x="660" y="380" text-anchor="middle" font-size="15" font-weight="700" fill="#D9822B">验证，依赖真实世界</text>
+  <text x="660" y="440" text-anchor="middle" font-size="13" fill="#8A94A0">Kaggle 工程竞赛，40 万美元奖金</text>
+
+  <!-- VS -->
+  <circle cx="450" cy="280" r="24" fill="#FFFFFF" stroke="#C7CFD8" stroke-width="2"/>
+  <text x="450" y="286" text-anchor="middle" font-size="16" font-weight="700" fill="#2B3A4A">VS</text>
+</svg>

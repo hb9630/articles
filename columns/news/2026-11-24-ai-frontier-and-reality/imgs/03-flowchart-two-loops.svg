@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="900" height="580" fill="#FFFFFF"/>
+
+  <text x="450" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">对错，由谁判定</text>
+
+  <!-- 左面板：电脑里的循环 -->
+  <rect x="50" y="88" width="380" height="400" rx="12" fill="#F2FAF5" stroke="#D5EEDF" stroke-width="1.5"/>
+  <text x="240" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#2E9E6B">在电脑里</text>
+
+  <!-- 循环轨道 -->
+  <circle cx="240" cy="300" r="98" fill="none" stroke="#ABD9C2" stroke-width="2" stroke-dasharray="7 7"/>
+  <!-- 顺时针方向箭头 -->
+  <g fill="#2E9E6B">
+    <path d="M 0 -6 L 11 0 L 0 6 Z" transform="translate(313,227) rotate(45)"/>
+    <path d="M 0 -6 L 11 0 L 0 6 Z" transform="translate(313,373) rotate(135)"/>
+    <path d="M 0 -6 L 11 0 L 0 6 Z" transform="translate(167,373) rotate(225)"/>
+    <path d="M 0 -6 L 11 0 L 0 6 Z" transform="translate(167,227) rotate(315)"/>
+  </g>
+
+  <!-- 四节点 -->
+  <g font-size="14" fill="#2B3A4A" text-anchor="middle">
+    <rect x="184" y="168" width="112" height="42" rx="8" fill="#FFFFFF" stroke="#8FCBAA" stroke-width="1.5"/>
+    <text x="240" y="194">写出方案</text>
+    <rect x="295" y="279" width="112" height="42" rx="8" fill="#FFFFFF" stroke="#8FCBAA" stroke-width="1.5"/>
+    <text x="351" y="305">自动检查</text>
+    <rect x="184" y="390" width="112" height="42" rx="8" fill="#FFFFFF" stroke="#8FCBAA" stroke-width="1.5"/>
+    <text x="240" y="416">知道对错</text>
+    <rect x="73" y="279" width="112" height="42" rx="8" fill="#FFFFFF" stroke="#8FCBAA" stroke-width="1.5"/>
+    <text x="129" y="305">马上修改</text>
+  </g>
+  <text x="240" y="294" text-anchor="middle" font-size="16" font-weight="700" fill="#2E9E6B">几秒钟</text>
+  <text x="240" y="318" text-anchor="middle" font-size="16" font-weight="700" fill="#2E9E6B">一个来回</text>
+  <text x="240" y="468" text-anchor="middle" font-size="13" fill="#8A94A0">电脑自动判对错，AI 越练越强</text>
+
+  <!-- 右面板：真实世界的链条 -->
+  <rect x="470" y="88" width="380" height="400" rx="12" fill="#FDF5EE" stroke="#F3DFC8" stroke-width="1.5"/>
+  <text x="660" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#D9822B">在真实世界</text>
+
+  <g font-size="14" fill="#2B3A4A" text-anchor="middle">
+    <rect x="565" y="140" width="190" height="46" rx="8" fill="#FFFFFF" stroke="#E8B98A" stroke-width="1.5"/>
+    <text x="660" y="168">画出设计图纸</text>
+    <rect x="565" y="222" width="190" height="46" rx="8" fill="#FFFFFF" stroke="#E8B98A" stroke-width="1.5"/>
+    <text x="660" y="250">人工审图</text>
+    <rect x="565" y="304" width="190" height="46" rx="8" fill="#FFFFFF" stroke="#E8B98A" stroke-width="1.5"/>
+    <text x="660" y="332">工程师盖章</text>
+    <rect x="565" y="386" width="190" height="46" rx="8" fill="#FFFFFF" stroke="#E8B98A" stroke-width="1.5"/>
+    <text x="660" y="414">工地施工</text>
+  </g>
+  <g stroke="#D9822B" stroke-width="2" fill="#D9822B">
+    <line x1="660" y1="186" x2="660" y2="216"/><path d="M 654 210 L 660 222 L 666 210 Z" stroke="none"/>
+    <line x1="660" y1="268" x2="660" y2="298"/><path d="M 654 292 L 660 304 L 666 292 Z" stroke="none"/>
+    <line x1="660" y1="350" x2="660" y2="380"/><path d="M 654 374 L 660 386 L 666 374 Z" stroke="none"/>
+  </g>
+  <text x="660" y="458" text-anchor="middle" font-size="13" fill="#D9534F">出错？要到工地才知道，一来一回好几个月</text>
+
+  <!-- 底部引言 -->
+  <rect x="50" y="508" width="800" height="52" rx="10" fill="#F4F6F8"/>
+  <text x="450" y="530" text-anchor="middle" font-size="15" font-weight="700" fill="#2B3A4A">物理不在乎你的代码能不能编译通过</text>
+  <text x="450" y="550" text-anchor="middle" font-size="12" fill="#8A94A0">—— 比赛官网</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="900" height="540" fill="#FFFFFF"/>
+
+  <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">「最后一次工程考试」成绩单</text>
+  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">比赛满分 1.00 分，下面按百分制换算，三种考试放一起看</text>
+
+  <!-- 条 1：教科书问答 -->
+  <text x="90" y="140" font-size="16" font-weight="600" fill="#2B3A4A">教科书式问答（做题）</text>
+  <rect x="90" y="152" width="681" height="38" rx="6" fill="#2E9E6B"/>
+  <text x="104" y="177" font-size="15" fill="#FFFFFF">90 分以上是常态</text>
+
+  <!-- 条 2：真实工程 -->
+  <text x="90" y="245" font-size="16" font-weight="600" fill="#2B3A4A">真实工程设计（干活）</text>
+  <rect x="90" y="257" width="355" height="38" rx="6" fill="#E8842C"/>
+  <text x="104" y="282" font-size="15" fill="#FFFFFF">不到 50 分</text>
+
+  <!-- 条 3：获奖线 -->
+  <text x="90" y="350" font-size="16" font-weight="600" fill="#2B3A4A">这次比赛的获奖资格线</text>
+  <rect x="90" y="362" width="102" height="38" rx="6" fill="#D9534F"/>
+  <text x="205" y="387" font-size="15" font-weight="600" fill="#D9534F">0.138 分（满分 1.00，换算 13.8 分）就能进获奖名单</text>
+
+  <!-- 坐标轴 -->
+  <line x1="90" y1="430" x2="830" y2="430" stroke="#C7CFD8" stroke-width="1.5"/>
+  <g stroke="#C7CFD8" stroke-width="1.5">
+    <line x1="90" y1="424" x2="90" y2="436"/><line x1="275" y1="424" x2="275" y2="436"/>
+    <line x1="460" y1="424" x2="460" y2="436"/><line x1="645" y1="424" x2="645" y2="436"/><line x1="830" y1="424" x2="830" y2="436"/>
+  </g>
+  <g font-size="12" fill="#8A94A0" text-anchor="middle">
+    <text x="90" y="454">0%</text><text x="275" y="454">25%</text><text x="460" y="454">50%</text>
+    <text x="645" y="454">75%</text><text x="830" y="454">100%</text>
+  </g>
+
+  <text x="450" y="500" text-anchor="middle" font-size="14" fill="#8A94A0">56 道隐藏大题 · 每道限时 6 小时 · 出题方 Google</text>
+</svg>

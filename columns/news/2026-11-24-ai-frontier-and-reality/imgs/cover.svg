@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="900" height="383" fill="#F7F8FA"/>
+
+  <!-- 标题区 -->
+  <text x="450" y="82" text-anchor="middle" font-size="34" font-weight="700" fill="#2B3A4A">AI 的前沿与现实</text>
+  <text x="450" y="118" text-anchor="middle" font-size="15" fill="#8A94A0">一项数学突破与一场工程考试，同在 2026 年 11 月</text>
+  <line x1="150" y1="142" x2="750" y2="142" stroke="#E3E7EC" stroke-width="1"/>
+
+  <!-- 左卡片：数学卷子 -->
+  <rect x="70" y="160" width="330" height="195" rx="12" fill="#FFFFFF" stroke="#D5EEDF" stroke-width="1.5"/>
+  <text x="235" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#2E9E6B">数学卷子</text>
+  <!-- 试卷 -->
+  <rect x="150" y="208" width="170" height="108" rx="4" fill="#FFFFFF" stroke="#B7C2CC" stroke-width="1.5"/>
+  <line x1="166" y1="234" x2="286" y2="234" stroke="#C9D2DA" stroke-width="3" stroke-linecap="round"/>
+  <line x1="166" y1="254" x2="286" y2="254" stroke="#C9D2DA" stroke-width="3" stroke-linecap="round"/>
+  <line x1="166" y1="274" x2="240" y2="274" stroke="#C9D2DA" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 262 288 l 9 9 l 17 -19" fill="none" stroke="#2E9E6B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="235" y="342" text-anchor="middle" font-size="13" fill="#2E9E6B" font-weight="600">电脑自动批改</text>
+
+  <!-- 右卡片：工程图纸 -->
+  <rect x="500" y="160" width="330" height="195" rx="12" fill="#FFFFFF" stroke="#F3DFC8" stroke-width="1.5"/>
+  <text x="665" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#D9822B">工程图纸</text>
+  <!-- 图纸 -->
+  <rect x="560" y="208" width="210" height="108" rx="4" fill="#F3F7FB" stroke="#B9C6D2" stroke-width="1.5"/>
+  <!-- 网格 -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="595" y1="212" x2="595" y2="312"/><line x1="630" y1="212" x2="630" y2="312"/>
+    <line x1="665" y1="212" x2="665" y2="312"/><line x1="700" y1="212" x2="700" y2="312"/><line x1="735" y1="212" x2="735" y2="312"/>
+    <line x1="564" y1="240" x2="766" y2="240"/><line x1="564" y1="275" x2="766" y2="275"/>
+  </g>
+  <!-- 喷淋头 -->
+  <g stroke="#2F80ED" stroke-width="2" fill="#2F80ED">
+    <line x1="595" y1="212" x2="595" y2="220"/><circle cx="595" cy="223" r="3" stroke="none"/>
+    <line x1="640" y1="212" x2="640" y2="220"/><circle cx="640" cy="223" r="3" stroke="none"/>
+    <line x1="685" y1="212" x2="685" y2="220"/><circle cx="685" cy="223" r="3" stroke="none"/>
+  </g>
+  <!-- 钢梁 -->
+  <rect x="572" y="232" width="186" height="12" rx="2" fill="#6B7684"/>
+  <!-- 风管 -->
+  <rect x="585" y="258" width="115" height="15" rx="7" fill="#E6EDF3" stroke="#9AA7B4" stroke-width="1.5"/>
+  <!-- 管道折线 -->
+  <polyline points="615,284 615,303 700,303 700,286" fill="none" stroke="#2F80ED" stroke-width="3.5"/>
+  <!-- 碰撞标记 -->
+  <path d="M 648 284 l 12 12 M 660 284 l -12 12" stroke="#D9534F" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="736" y="272" font-size="20" font-weight="700" fill="#E8842C">?</text>
+  <text x="665" y="342" text-anchor="middle" font-size="13" fill="#D9822B" font-weight="600">物理说了算</text>
+
+  <!-- VS 徽章 -->
+  <circle cx="450" cy="258" r="26" fill="#FFFFFF" stroke="#C7CFD8" stroke-width="2"/>
+  <text x="450" y="265" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3A4A">VS</text>
+</svg>
