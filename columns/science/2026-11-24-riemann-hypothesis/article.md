@@ -127,10 +127,6 @@ theorem add_comm (a b : ℕ) : a + b = b + a := by
 
 ![人审与机验的对照：五年读不完的稿子，编译器一遍过](imgs/06-lean-pipeline.svg)
 
-## 相关阅读
-
-- [AI 的前沿与现实](../../news/2026-11-24-ai-frontier-and-reality/article.md)——黎曼猜想「AI 证明」与 PLE 工程竞赛的详情梳理
-
 ***
 
 **声明**：本文由 AI 辅助整理与加工，事实素材来自文中所列公开来源（Alpöge 个人网站、BBC 中文网、红星新闻、克雷数学研究所、开普勒猜想与 Flyspeck 项目公开文献、Lean Prover 与 mathlib 官方仓库、《自然》杂志），发布前经作者审订。
