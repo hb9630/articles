@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
   <rect width="900" height="540" fill="#FFFFFF"/>
 
-  <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">素数的串，乘出全体数的和（s = 2 这档）</text>
-  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">每个素数一串，全部连乘，恰好拼出全体整数平方的倒数之和</text>
+  <text x="450" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2B3A4A">素数的展开式，乘出全体数的和（s = 2 这档）</text>
+  <text x="450" y="84" text-anchor="middle" font-size="14" fill="#8A94A0">每个素数一个展开式，全部连乘，恰好拼出全体整数平方的倒数之和</text>
 
   <!-- 左框：全体数的和 -->
   <rect x="80" y="120" width="320" height="120" rx="10" fill="#F7FAFD" stroke="#B9C6D2" stroke-width="1.5"/>
@@ -15,25 +15,25 @@
 
   <!-- 右框：拆分连乘 -->
   <rect x="500" y="120" width="320" height="120" rx="10" fill="#F7FCF9" stroke="#9FD4B8" stroke-width="1.5"/>
-  <text x="660" y="150" text-anchor="middle" font-size="15" fill="#3B4A5A">每个素数一串，全部连乘：</text>
+  <text x="660" y="150" text-anchor="middle" font-size="15" fill="#3B4A5A">每个素数一个展开式，全部连乘：</text>
   <text x="660" y="182" text-anchor="middle" font-size="16" fill="#3B4A5A"><tspan fill="#3B82C4">(1+¼+1/16+…)</tspan> × <tspan fill="#2E9E6B">(1+⅑+1/81+…)</tspan> × <tspan fill="#D9534F">(1+1/25+…)</tspan> × …</text>
-  <text x="660" y="214" text-anchor="middle" font-size="14" fill="#8A94A0">2 一串、3 一串、5 一串……</text>
+  <text x="660" y="214" text-anchor="middle" font-size="14" fill="#8A94A0">2 一个展开式、3 一个、5 一个……</text>
 
   <!-- 下半：1/36 拼装 -->
   <text x="450" y="290" text-anchor="middle" font-size="16" font-weight="600" fill="#2B3A4A">为什么相等？看 1/36 怎么拼出来（36 = 2² × 3²）</text>
 
   <g font-size="14">
     <rect x="90" y="310" width="230" height="72" rx="8" fill="#F7FAFD" stroke="#3B82C4" stroke-width="1.5"/>
-    <text x="110" y="336" fill="#2B3A4A">2 的串</text>
+    <text x="110" y="336" fill="#2B3A4A">2 的展开式</text>
     <text x="110" y="366" fill="#3B4A5A">1 + <tspan font-weight="700" fill="#D9534F">¼</tspan> + 1/16 + …</text>
 
     <rect x="335" y="310" width="230" height="72" rx="8" fill="#F7FAFD" stroke="#2E9E6B" stroke-width="1.5"/>
-    <text x="355" y="336" fill="#2B3A4A">3 的串</text>
+    <text x="355" y="336" fill="#2B3A4A">3 的展开式</text>
     <text x="355" y="366" fill="#3B4A5A">1 + <tspan font-weight="700" fill="#D9534F">⅑</tspan> + 1/81 + …</text>
 
     <rect x="580" y="310" width="230" height="72" rx="8" fill="#F7FAFD" stroke="#D9534F" stroke-width="1.5"/>
-    <text x="600" y="336" fill="#2B3A4A">5 的串</text>
-    <text x="600" y="366" fill="#3B4A5A">挑 <tspan font-weight="700" fill="#D9534F">1</tspan>，其余串也各挑 1</text>
+    <text x="600" y="336" fill="#2B3A4A">5 的展开式</text>
+    <text x="600" y="366" fill="#3B4A5A">挑 <tspan font-weight="700" fill="#D9534F">1</tspan>，其余展开式也各挑 1</text>
   </g>
 
   <text x="450" y="430" text-anchor="middle" font-size="22" font-weight="700" fill="#2B3A4A">¼ × ⅑ × 1 = <tspan fill="#D9534F">1/36</tspan></text>
