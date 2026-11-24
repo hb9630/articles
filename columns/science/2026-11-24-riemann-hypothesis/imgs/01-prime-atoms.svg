@@ -27,7 +27,7 @@
   <text x="508" y="279" text-anchor="middle" font-size="18" font-weight="700" fill="#D9534F">13</text>
 
   <!-- 地基 -->
-  <text x="450" y="360" text-anchor="middle" font-size="16" font-weight="600" fill="#2B3A4A">素数的规律，垫在下面的地基里</text>
+  <text x="450" y="360" text-anchor="middle" font-size="16" font-weight="600" fill="#2B3A4A">现代密码学，一层层建在素数规律上</text>
   <rect x="170" y="378" width="560" height="40" rx="6" fill="#F3F7FB" stroke="#B9C6D2" stroke-width="1.5"/>
   <text x="450" y="403" text-anchor="middle" font-size="15" fill="#3B4A5A">网上支付 · 加密通信（拆不开的大数）</text>
   <rect x="170" y="424" width="560" height="40" rx="6" fill="#E9F6EF" stroke="#9FD4B8" stroke-width="1.5"/>
