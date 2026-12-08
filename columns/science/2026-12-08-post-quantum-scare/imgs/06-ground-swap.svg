@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="258.336pt" viewBox="0 0 516.6 258.336" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T17:50:01.273859</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 258.336 
+L 516.6 258.336 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 75.4992 124.777152 
+L 210.0888 124.777152 
+Q 219.1284 124.777152 219.1284 120.386304 
+L 219.1284 79.405056 
+Q 219.1284 75.014208 210.0888 75.014208 
+L 75.4992 75.014208 
+Q 66.4596 75.014208 66.4596 79.405056 
+L 66.4596 120.386304 
+Q 66.4596 124.777152 75.4992 124.777152 
+z
+" clip-path="url(#pc515eef031)" style="fill: #dc3c3d; opacity: 0.1"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 291.4452 124.777152 
+L 426.0348 124.777152 
+Q 435.0744 124.777152 435.0744 120.386304 
+L 435.0744 79.405056 
+Q 435.0744 75.014208 426.0348 75.014208 
+L 291.4452 75.014208 
+Q 282.4056 75.014208 282.4056 79.405056 
+L 282.4056 120.386304 
+Q 282.4056 124.777152 291.4452 124.777152 
+z
+" clip-path="url(#pc515eef031)" style="fill: #257de0; opacity: 0.14"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b0b0b" x="258.3" y="26.71488" transform="rotate(-0 258.3 26.71488)">后量子密码：换地基，不换锁</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #dc3c3d" x="142.794" y="99.89568" transform="rotate(-0 142.794 99.89568)">旧地基（被量子计算机啃得动）</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #257de0" x="358.74" y="99.89568" transform="rotate(-0 358.74 99.89568)">新地基（连量子计算机也啃不动）</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 220.120202 114.53184 
+Q 280.896017 114.53184 339.99478 114.53184 
+" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #52514e; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 335.99478 112.53184 
+L 339.99478 114.53184 
+L 335.99478 116.53184 
+z
+" style="fill: #52514e; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #52514e; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b0b0b" x="258.3" y="148.68288" transform="rotate(-0 258.3 148.68288)">换地基 ≠ 换锁</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #52514e" x="258.3" y="187.71264" transform="rotate(-0 258.3 187.71264)">公钥密码的锁不变，地基换成格/编码/多变量/哈希签名。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc515eef031">
+   <rect x="7.2" y="7.2" width="502.2" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>

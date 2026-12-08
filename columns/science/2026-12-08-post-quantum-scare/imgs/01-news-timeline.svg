@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="247.26256pt" viewBox="0 0 516.6 247.26256" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T17:50:01.090752</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 247.26256 
+L 516.6 247.26256 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.266 63.563776 
+L 47.376 63.563776 
+Q 53.4024 63.563776 53.4024 60.7696 
+L 53.4024 42.14176 
+Q 53.4024 39.347584 47.376 39.347584 
+L 22.266 39.347584 
+Q 16.2396 39.347584 16.2396 42.14176 
+L 16.2396 60.7696 
+Q 16.2396 63.563776 22.266 63.563776 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #257de0; opacity: 0.9"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 66.4596 62.399536 
+L 485.2944 62.399536 
+Q 490.3164 62.399536 490.3164 60.071056 
+L 490.3164 41.676064 
+Q 490.3164 39.347584 485.2944 39.347584 
+L 66.4596 39.347584 
+Q 61.4376 39.347584 61.4376 41.676064 
+L 61.4376 60.071056 
+Q 61.4376 62.399536 66.4596 62.399536 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #fcfcfb; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 22.266 94.998256 
+L 47.376 94.998256 
+Q 53.4024 94.998256 53.4024 92.20408 
+L 53.4024 73.57624 
+Q 53.4024 70.782064 47.376 70.782064 
+L 22.266 70.782064 
+Q 16.2396 70.782064 16.2396 73.57624 
+L 16.2396 92.20408 
+Q 16.2396 94.998256 22.266 94.998256 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #dc3c3d; opacity: 0.9"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 66.4596 93.834016 
+L 485.2944 93.834016 
+Q 490.3164 93.834016 490.3164 91.505536 
+L 490.3164 73.110544 
+Q 490.3164 70.782064 485.2944 70.782064 
+L 66.4596 70.782064 
+Q 61.4376 70.782064 61.4376 73.110544 
+L 61.4376 91.505536 
+Q 61.4376 93.834016 66.4596 93.834016 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #fcfcfb; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 22.266 126.432736 
+L 47.376 126.432736 
+Q 53.4024 126.432736 53.4024 123.63856 
+L 53.4024 105.01072 
+Q 53.4024 102.216544 47.376 102.216544 
+L 22.266 102.216544 
+Q 16.2396 102.216544 16.2396 105.01072 
+L 16.2396 123.63856 
+Q 16.2396 126.432736 22.266 126.432736 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #257de0; opacity: 0.9"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 66.4596 125.268496 
+L 485.2944 125.268496 
+Q 490.3164 125.268496 490.3164 122.940016 
+L 490.3164 104.545024 
+Q 490.3164 102.216544 485.2944 102.216544 
+L 66.4596 102.216544 
+Q 61.4376 102.216544 61.4376 104.545024 
+L 61.4376 122.940016 
+Q 61.4376 125.268496 66.4596 125.268496 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #fcfcfb; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 22.266 157.867216 
+L 47.376 157.867216 
+Q 53.4024 157.867216 53.4024 155.07304 
+L 53.4024 136.4452 
+Q 53.4024 133.651024 47.376 133.651024 
+L 22.266 133.651024 
+Q 16.2396 133.651024 16.2396 136.4452 
+L 16.2396 155.07304 
+Q 16.2396 157.867216 22.266 157.867216 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #dc3c3d; opacity: 0.9"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 66.4596 156.702976 
+L 485.2944 156.702976 
+Q 490.3164 156.702976 490.3164 154.374496 
+L 490.3164 135.979504 
+Q 490.3164 133.651024 485.2944 133.651024 
+L 66.4596 133.651024 
+Q 61.4376 133.651024 61.4376 135.979504 
+L 61.4376 154.374496 
+Q 61.4376 156.702976 66.4596 156.702976 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #fcfcfb; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 22.266 189.301696 
+L 47.376 189.301696 
+Q 53.4024 189.301696 53.4024 186.50752 
+L 53.4024 167.87968 
+Q 53.4024 165.085504 47.376 165.085504 
+L 22.266 165.085504 
+Q 16.2396 165.085504 16.2396 167.87968 
+L 16.2396 186.50752 
+Q 16.2396 189.301696 22.266 189.301696 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #257de0; opacity: 0.9"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 66.4596 188.137456 
+L 485.2944 188.137456 
+Q 490.3164 188.137456 490.3164 185.808976 
+L 490.3164 167.413984 
+Q 490.3164 165.085504 485.2944 165.085504 
+L 66.4596 165.085504 
+Q 61.4376 165.085504 61.4376 167.413984 
+L 61.4376 185.808976 
+Q 61.4376 188.137456 66.4596 188.137456 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #fcfcfb; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 22.266 220.736176 
+L 47.376 220.736176 
+Q 53.4024 220.736176 53.4024 217.942 
+L 53.4024 199.31416 
+Q 53.4024 196.519984 47.376 196.519984 
+L 22.266 196.519984 
+Q 16.2396 196.519984 16.2396 199.31416 
+L 16.2396 217.942 
+Q 16.2396 220.736176 22.266 220.736176 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #257de0; opacity: 0.9"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 66.4596 219.571936 
+L 485.2944 219.571936 
+Q 490.3164 219.571936 490.3164 217.243456 
+L 490.3164 198.848464 
+Q 490.3164 196.519984 485.2944 196.519984 
+L 66.4596 196.519984 
+Q 61.4376 196.519984 61.4376 198.848464 
+L 61.4376 217.243456 
+Q 61.4376 219.571936 66.4596 219.571936 
+z
+" clip-path="url(#p233bf19e13)" style="fill: #fcfcfb; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #ffffff" x="49.887" y="55.25568" transform="rotate(-0 49.887 55.25568)">11-30</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC'; text-anchor: start; fill: #0b0b0b" x="72.486" y="54.873102" transform="rotate(-0 72.486 54.873102)">Anthropic 发布四篇格密码理论论文（含 Lean 形式化）</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #ffffff" x="49.887" y="86.69016" transform="rotate(-0 49.887 86.69016)">11-30</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC'; text-anchor: start; fill: #0b0b0b" x="72.486" y="86.88016" transform="rotate(-0 72.486 86.88016)">网络疯传「前沿 AI 破了 RSA-2048」——实为后量子格方案</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #ffffff" x="49.887" y="118.12464" transform="rotate(-0 49.887 118.12464)">12-01</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC'; text-anchor: start; fill: #0b0b0b" x="72.486" y="118.31464" transform="rotate(-0 72.486 118.31464)">Cloudflare 博客：《后量子加密仍然安全》</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #ffffff" x="49.887" y="149.55912" transform="rotate(-0 49.887 149.55912)">12-02</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC'; text-anchor: start; fill: #0b0b0b" x="72.486" y="149.74912" transform="rotate(-0 72.486 149.74912)">NSA 建议国家安全系统立即加速向后量子密码迁移</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #ffffff" x="49.887" y="180.9936" transform="rotate(-0 49.887 180.9936)">12-03</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC'; text-anchor: start; fill: #0b0b0b" x="72.486" y="180.873522" transform="rotate(-0 72.486 180.873522)">CISA/ONCD/NSA 联合表态；加密市场跌破 2 万亿美元</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #ffffff" x="49.887" y="212.42808" transform="rotate(-0 49.887 212.42808)">12-03</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC'; text-anchor: start; fill: #0b0b0b" x="72.486" y="212.61808" transform="rotate(-0 72.486 212.61808)">Cloudflare 时间表从 2029 提前到 2027</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b0b0b" x="258.3" y="19.52" transform="rotate(-0 258.3 19.52)">本周消息串</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p233bf19e13">
+   <rect x="7.2" y="7.21456" width="502.2" height="232.848"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="548.7pt" height="308.776pt" viewBox="0 0 548.7 308.776" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T17:50:01.176217</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 308.776 
+L 548.7 308.776 
+L 548.7 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.3 274.576 
+L 541.5 274.576 
+L 541.5 30.64 
+L 39.3 30.64 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="ma231c7f0ff" d="M 0 0 
+L 0 3.5 
+" style="stroke: #52514e; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma231c7f0ff" x="138.218182" y="274.576" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; fill: #52514e" transform="translate(123.218182 290.376)">小数字</text>
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; fill: #52514e" transform="translate(98.243182 300.376)">（95×87=8265）</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#ma231c7f0ff" x="442.581818" y="274.576" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; fill: #52514e" transform="translate(432.581818 290.376)">大数</text>
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; fill: #52514e" transform="translate(418.136506 300.376)">（600 位）</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 39.3 274.576 
+L 541.5 274.576 
+" clip-path="url(#p6cf018b3a9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <defs>
+       <path id="m9869e8b05f" d="M 0 0 
+L -3.5 0 
+" style="stroke: #52514e; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9869e8b05f" x="39.3" y="274.576" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: end; fill: #52514e" x="32.3" y="278.976" transform="rotate(-0 32.3 278.976)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 39.3 223.756 
+L 541.5 223.756 
+" clip-path="url(#p6cf018b3a9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m9869e8b05f" x="39.3" y="223.756" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: end; fill: #52514e" x="32.3" y="228.156" transform="rotate(-0 32.3 228.156)">5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 39.3 172.936 
+L 541.5 172.936 
+" clip-path="url(#p6cf018b3a9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m9869e8b05f" x="39.3" y="172.936" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: end; fill: #52514e" x="32.3" y="177.336" transform="rotate(-0 32.3 177.336)">10</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <path d="M 39.3 122.116 
+L 541.5 122.116 
+" clip-path="url(#p6cf018b3a9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m9869e8b05f" x="39.3" y="122.116" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: end; fill: #52514e" x="32.3" y="126.516" transform="rotate(-0 32.3 126.516)">15</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <path d="M 39.3 71.296 
+L 541.5 71.296 
+" clip-path="url(#p6cf018b3a9)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m9869e8b05f" x="39.3" y="71.296" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: end; fill: #52514e" x="32.3" y="75.696" transform="rotate(-0 32.3 75.696)">20</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle" x="16" y="152.608" transform="rotate(-90 16 152.608)">所需时间（对数量级）</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 39.3 274.576 
+L 39.3 30.64 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 39.3 274.576 
+L 541.5 274.576 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 62.127273 274.576 
+L 214.309091 274.576 
+L 214.309091 264.412 
+L 62.127273 264.412 
+z
+" clip-path="url(#p6cf018b3a9)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 366.490909 274.576 
+L 518.672727 274.576 
+L 518.672727 71.296 
+L 366.490909 71.296 
+z
+" clip-path="url(#p6cf018b3a9)" style="fill: #9ec5f4"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b0b0b" x="138.218182" y="259.0264" transform="rotate(-0 138.218182 259.0264)">1</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b0b0b" x="442.581818" y="65.9104" transform="rotate(-0 442.581818 65.9104)">&gt;20</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.5px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #52514e" x="138.218182" y="272.5432" transform="rotate(-0 138.218182 272.5432)">相乘秒算</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #dc3c3d" x="442.581818" y="272.5432" transform="rotate(-0 442.581818 272.5432)">分解需试到宇宙年龄</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b0b0b" x="290.4" y="18.64" transform="rotate(-0 290.4 18.64)">RSA：相乘秒算，分解极难</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6cf018b3a9">
+   <rect x="39.3" y="30.64" width="502.2" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>

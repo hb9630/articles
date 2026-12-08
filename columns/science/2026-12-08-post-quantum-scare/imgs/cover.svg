@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <rect width="900" height="400" fill="#fcfcfb"/>
+  <rect x="0" y="0" width="900" height="400" fill="url(#bgGrad)"/>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#256abf"/>
+      <stop offset="55%" stop-color="#257de0"/>
+      <stop offset="100%" stop-color="#1c5cab"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <!-- 背景几何：钥匙/锁的剪影 -->
+  <g fill="#ffffff" opacity="0.10">
+    <rect x="620" y="120" width="150" height="220" rx="30"/>
+    <rect x="660" y="160" width="70" height="60" rx="10"/>
+    <rect x="710" y="150" width="40" height="40" rx="8"/>
+  </g>
+  <g fill="#ffffff" opacity="0.06">
+    <circle cx="770" cy="230" r="70"/>
+    <circle cx="770" cy="230" r="40"/>
+  </g>
+  <!-- 标题 -->
+  <text x="60" y="150" font-family="Noto Sans CJK SC, sans-serif" font-size="40" font-weight="bold" fill="#0b0b0b">后量子时代</text>
+  <text x="60" y="200" font-family="Noto Sans CJK SC, sans-serif" font-size="40" font-weight="bold" fill="#0b0b0b">要提前到来</text>
+  <text x="60" y="250" font-family="Noto Sans CJK SC, sans-serif" font-size="26" fill="#52514e">你的账户还安全吗？</text>
+  <!-- 副标题 -->
+  <rect x="60" y="290" width="620" height="60" rx="8" fill="url(#bar)"/>
+  <text x="80" y="312" font-family="Noto Sans CJK SC, sans-serif" font-size="16" fill="#0b0b0b">量子计算机要啃的锁，是另一道地基——12 月真实发生的一切</text>
+  <text x="80" y="332" font-family="Noto Sans CJK SC, sans-serif" font-size="13" fill="#52514e">2026-12-08 · 科学 · 事实随文标注</text>
+  <!-- 危险语义红点 -->
+  <circle cx="840" cy="120" r="14" fill="#dc3c3d"/>
+  <circle cx="840" cy="160" r="14" fill="#dc3c3d"/>
+</svg>
