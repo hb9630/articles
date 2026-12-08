@@ -22,11 +22,11 @@ coverImage: imgs/cover.svg
 
 ## 开场：消息串从一篇论文开始
 
-11 月 30 日，Anthropic 发布四篇关于格密码（lattice cryptography）的理论论文，同时公开了 Lean 形式化验证。NPR、NBC、Reuters 等媒体相继报道。此前数日，网络上已经疯传一条耸动的消息："前沿 AI 破掉了 RSA-2048"。
+11 月 30 日，Anthropic 发布四篇关于格密码（lattice cryptography）的理论论文，同时公开了 Lean 形式化验证（[NPR](https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption)、[NBC](https://www.nbcnews.com/tech/security/anthropic-discovers-theoretical-attack-post-quantum-encryption-sources-rcna612068)、[Reuters](https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03) 等媒体相继报道）。此前数日，网络上已经疯传一条耸动的消息："前沿 AI 破掉了 RSA-2048"。
 
-这条消息是假的：那篇论文针对的不是 RSA，而是**后量子格密码**。MLQ 方面专门写了澄清。
+这条消息是假的：那篇论文针对的不是 RSA，而是**后量子格密码**。MLQ 方面专门写了澄清（[mlq.ai](https://mlq.ai/news/anthropics-coming-crypto-result-targets-post-quantum-encryption-not-rsa)）。
 
-12 月 1 日，Cloudflare 发布技术博客《Post-quantum cryptography is still safe》；12 月 2 日，NSA 发布新闻稿；12 月 3 日，CISA、ONCD、NSA 联合表态，加密市场暴跌，Cloudflare 把时间表提前，OpenAI 和 Anthropic 宣布加速自家系统的迁移。
+12 月 1 日，Cloudflare 发布技术博客《Post-quantum cryptography is still safe》（[原文](https://blog.cloudflare.com/pq-is-still-safe)）；12 月 2 日，NSA 发布新闻稿（[原文](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/)）；12 月 3 日，CISA、ONCD、NSA 联合表态（[The Record](https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance)），加密市场暴跌，Cloudflare 把时间表提前，OpenAI 和 Anthropic 宣布加速自家系统的迁移。
 
 一条新闻链，一篇论文，一个"恐慌"。下面我们一层层剥开。
 
@@ -102,9 +102,9 @@ NIST 在 2024 年 8 月发布了后量子标准：FIPS 203（ML-KEM/Kyber）和 
 
 **NSA 与监管**：NSA 建议国家安全系统立即加速迁移；CISA、ONCD、NSA 联合表态。
 
-**市场**：加密市场跌破 2 万亿美元（BTC 约 -14%、ETH 约 -4%+）。
+**市场**：加密市场跌破 2 万亿美元（BTC 约 -14%、ETH 约 -4%+）（[Reuters](https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03)）。
 
-**行业**：Cloudflare 把全面后量子时间表从 2029 提前到 2027；OpenAI、Anthropic 加速自家系统迁移。
+**行业**：Cloudflare 把全面后量子时间表从 2029 提前到 2027（[Cloudflare 博客](https://blog.cloudflare.com/pq-is-still-safe)）；OpenAI、Anthropic 加速自家系统迁移。
 
 ![12 月事件时间线](imgs/07-timeline.svg)
 
