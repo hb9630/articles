@@ -1,3 +1,5 @@
-*~
-.DS_Store
-Thumbs.db
+.env
+.baoyu-skills/
+*.pyc
+__pycache__/
+.venv/
