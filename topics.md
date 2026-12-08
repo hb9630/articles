@@ -7,7 +7,7 @@
 
 ## 已成文
 
-- 2026-12-08 后量子时代要提前到来，你的账户还安全吗？ — [columns/science/2026-12-08-post-quantum-scare/article.md](columns/science/2026-12-08-post-quantum-scare/article.md) `[栏] science`
+- 2026-12-08 后量子时代要提前到来，你的钱包还安全吗？ — [columns/science/2026-12-08-post-quantum-scare/article.md](columns/science/2026-12-08-post-quantum-scare/article.md) `[栏] science`
 - 2026-11-24 黎曼猜想：一道悬赏百万美元的题，悬了 167 年 — [columns/science/2026-11-24-riemann-hypothesis/article.md](columns/science/2026-11-24-riemann-hypothesis/article.md) `[栏] science`
 - 2026-11-24 AI 的前沿与现实 — [columns/news/2026-11-24-ai-frontier-and-reality/article.md](columns/news/2026-11-24-ai-frontier-and-reality/article.md) `[栏] news × 社评`
 - 2026-12-07 泰坦尼克，Jack 和 Rose 谁能活下来？（决策树入门） — [columns/science/2026-12-07-titanic-decision-tree/article.md](columns/science/2026-12-07-titanic-decision-tree/article.md) `[栏] science`
