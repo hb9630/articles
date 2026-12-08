@@ -18,7 +18,10 @@ coverImage: imgs/cover.svg
 
 它的结论是"我发现了新算法"，而不是"我的算法能破加密"。真正的故事，是这篇论文为什么会引发一场持续三天的恐慌——以及你到底该不该慌。
 
-![本周消息串：比特币-14%、以太坊-4%+、加密市场跌破2万亿美元；NSA喊话；Cloudflare时间表提前到2027](imgs/01-news-timeline.svg)
+* 比特币跌约 14%、以太坊跌约 4%+、加密市场跌破 2 万亿美元（[Reuters](https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03)）
+* 美国国家安全局罕见喊话，要求国家安全系统立即加速向后量子密码迁移（[NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/)）
+* Cloudflare 把全面后量子加密的时间表从 2029 提前到 2027（[Cloudflare](https://blog.cloudflare.com/pq-is-still-safe)）
+* 导火索是一篇数学论文：Anthropic 11 月 30 日发布四篇格密码理论论文（[NPR](https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption)、[Reuters](https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03)）
 
 ## 开场：消息串从一篇论文开始
 
