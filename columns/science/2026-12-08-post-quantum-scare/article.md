@@ -12,7 +12,7 @@ coverImage: imgs/cover.svg
 
 # 后量子时代要提前到来，你的钱包还安全吗？
 
-本周的消息串在一起：比特币跌约 14%、以太坊跌约 4%+，加密市场跌破 2 万亿美元；美国国家安全局罕见喊话，要求国家安全系统立即加速向后量子密码迁移；Cloudflare 把全面后量子加密的时间表从 2029 提前到 2027。导火索是一篇数学论文。
+本周的消息串在一起：比特币跌约 14%、以太坊跌约 4%+，加密市场跌破 2 万亿美元（[Reuters](https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03)）；美国国家安全局罕见喊话，要求国家安全系统立即加速向后量子密码迁移（[NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/)）；Cloudflare 把全面后量子加密的时间表从 2029 提前到 2027（[Cloudflare](https://blog.cloudflare.com/pq-is-still-safe)）。导火索是一篇数学论文。
 
 但先说结论：**这篇论文没有攻破任何东西。**
 
