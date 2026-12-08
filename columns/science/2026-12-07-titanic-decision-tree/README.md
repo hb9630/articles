@@ -94,6 +94,14 @@ Jack/Rose 是电影虚构角色，**不在真实数据集里**——文中已声
 
 图表规范速记（已固化进 `make_charts.py`，改图别破坏）：白底、细柱≤24px、数据端 4px 圆角、蓝 `#257de0` 主色、状态红 `#dc3c3d` 仅用于「遇难」语义、柱尖直接标值、细实线网格、单系列不出图例；配色已过 CVD 验证。
 
+## 发布配置（下篇已验证）
+
+- 技能：`baoyu-post-to-wechat`（装在 `~/.claude/skills/`，源码 codeload 下载）
+- 命令要点：`npx -y bun ~/.claude/skills/baoyu-post-to-wechat/scripts/wechat-api.ts <md> --theme grace --color blue --author "九十三号楼" --cover <png> --remote --remote-host 101.43.229.230 --remote-user ubuntu --remote-identity-file ~/.ssh/tx_ed25519`
+- **本机 IP 不在微信白名单**：走 remote-api 经 tx 主机（ubuntu 用户）SSH SOCKS5 隧道；脚本默认 root@ 会 Permission denied，必须显式 `--remote-user ubuntu`
+- 凭证：`articles/.baoyu-skills/.env`（公众号 AppID/Secret）；偏好 `articles/.baoyu-skills/baoyu-post-to-wechat/EXTEND.md`（grace/blue）
+- 下篇发布于 2026-12-08（草稿），上篇样式为 default 主题，下篇 grace/blue 换风格
+
 ## 下一步（待用户 review 后）
 
 1. 按 review 意见改 `article.md`
