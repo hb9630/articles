@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+  <rect width="900" height="400" fill="#fcfcfb"/>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#256abf"/>
+      <stop offset="55%" stop-color="#257de0"/>
+      <stop offset="100%" stop-color="#1c5cab"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.60"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.97"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="400" fill="url(#bgGrad)"/>
+  <!-- 背景几何:房子剪影(与正文数据图同族的极简小屋) -->
+  <g fill="#ffffff" opacity="0.10">
+    <path d="M775 205 L835 130 L895 205 L895 300 L775 300 Z"/>
+  </g>
+  <g fill="#ffffff" opacity="0.06">
+    <rect x="795" y="225" width="32" height="34" rx="5"/>
+    <rect x="843" y="225" width="32" height="75" rx="5"/>
+  </g>
+  <!-- 标题 -->
+  <text x="60" y="96" font-family="Noto Sans CJK SC, sans-serif" font-size="40" font-weight="bold" fill="#0b0b0b">经济下行，</text>
+  <text x="60" y="146" font-family="Noto Sans CJK SC, sans-serif" font-size="40" font-weight="bold" fill="#0b0b0b">你的房子值多少？</text>
+  <!-- 三张估价卡 -->
+  <g>
+    <rect x="60" y="180" width="215" height="118" rx="12" fill="url(#card)"/>
+    <text x="80" y="212" font-family="Noto Sans CJK SC, sans-serif" font-size="16" fill="#52514e">中介说能挂</text>
+    <text x="80" y="272" font-family="Noto Sans CJK SC, sans-serif" font-size="52" font-weight="bold" fill="#2a78d6">300<tspan font-size="20" font-weight="normal" fill="#52514e"> 万</tspan></text>
+
+    <rect x="315" y="180" width="215" height="118" rx="12" fill="url(#card)"/>
+    <text x="335" y="212" font-family="Noto Sans CJK SC, sans-serif" font-size="16" fill="#52514e">App 弹出参考价</text>
+    <text x="335" y="272" font-family="Noto Sans CJK SC, sans-serif" font-size="52" font-weight="bold" fill="#2a78d6">260<tspan font-size="20" font-weight="normal" fill="#52514e"> 万</tspan></text>
+
+    <rect x="570" y="180" width="215" height="118" rx="12" fill="url(#card)"/>
+    <text x="590" y="212" font-family="Noto Sans CJK SC, sans-serif" font-size="16" fill="#52514e">银行评估师写</text>
+    <text x="590" y="272" font-family="Noto Sans CJK SC, sans-serif" font-size="52" font-weight="bold" fill="#2a78d6">240<tspan font-size="20" font-weight="normal" fill="#52514e"> 万</tspan></text>
+  </g>
+  <!-- 问句 -->
+  <text x="60" y="330" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="bold" fill="#eb6834">三个数，到底听谁的？</text>
+  <!-- 底部条 -->
+  <rect x="60" y="352" width="725" height="38" rx="8" fill="url(#bar)"/>
+  <text x="80" y="377" font-family="Noto Sans CJK SC, sans-serif" font-size="16" fill="#0b0b0b">从猜生死到猜数字：回归入门（上）—— 1460 套真实成交，机器估价这门手艺从头走一遍</text>
+</svg>
