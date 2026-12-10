@@ -50,19 +50,22 @@ def style(ax, ygrid=True):
 fig, ax = plt.subplots(figsize=(7.2, 4.2), dpi=150)
 ax.hist(y / 1000, bins=40, color="#3987e5", edgecolor="#fcfcfb", lw=0.6)
 mean_v, med_v = y.mean() / 1000, np.median(y) / 1000
-ax.axvline(mean_v, color=ORANGE, lw=2)
-ax.axvline(med_v, color=MUTED, lw=1.6, ls=(0, (4, 3)))
-ax.annotate(f"均值 18.1 万\n(被豪宅拉高)", xy=(mean_v, ax.get_ylim()[1] * 0.86),
-            xytext=(mean_v + 62, ax.get_ylim()[1] * 0.80), color=ORANGE, fontsize=10.5,
-            arrowprops=dict(arrowstyle="-", color=ORANGE, lw=1))
-ax.annotate("中位数 16.3 万\n(一半房子比它便宜)", xy=(med_v, ax.get_ylim()[1] * 0.46),
-            xytext=(med_v + 95, ax.get_ylim()[1] * 0.40), color=INK2, fontsize=10.5,
-            arrowprops=dict(arrowstyle="-", color=MUTED, lw=1))
+peak = ax.get_ylim()[1]
+# 半高参考线:钉在横轴上的两个「值」,不再画成穿透的竖线
+ax.vlines(med_v, 0, peak * 0.52, color=MUTED, lw=1.6, ls=(0, (4, 3)))
+ax.vlines(mean_v, 0, peak * 0.52, color=ORANGE, lw=2)
+ax.plot([med_v], [0], marker="v", color=MUTED, ms=10, clip_on=False, zorder=6)
+ax.plot([mean_v], [0], marker="v", color=ORANGE, ms=10, clip_on=False, zorder=6)
+# 轴下直接标值:中位数的文字往左排、均值的文字往右排,同一行不会叠
+ax.text(med_v - 8, -0.16, "中位数 16.3 万\n(一半的房子更便宜) ▲", ha="right", va="top",
+        transform=ax.get_xaxis_transform(), color="#52514e", fontsize=10.5, linespacing=1.5)
+ax.text(mean_v + 8, -0.16, "▲ 均值 18.1 万\n(被豪宅尾巴拉高)", ha="left", va="top",
+        transform=ax.get_xaxis_transform(), color=ORANGE, fontsize=10.5, linespacing=1.5)
 ax.set_xlabel("成交价(千美元)")
 ax.set_ylabel("套数")
-ax.set_title("1460 套房的成交价分布:一条右偏的长尾巴", loc="left", pad=10)
+ax.set_title("1460 套房的成交价分布:尾巴拖向右边,均值被拽过中位数", loc="left", pad=10)
 style(ax)
-fig.tight_layout()
+fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
 plt.close(fig)
 
