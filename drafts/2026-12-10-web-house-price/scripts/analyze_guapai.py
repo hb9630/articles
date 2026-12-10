@@ -102,3 +102,35 @@ for lo, hi in [(30, 50), (50, 70), (70, 90), (90, 200)]:
     seg = df[(df["面积(㎡)"] >= lo) & (df["面积(㎡)"] < hi)]
     if len(seg):
         print(f"  {lo}-{hi}㎡: n={len(seg)} 中位 {seg['挂牌价(万)'].median():.0f} 万")
+
+# ---- 居室与楼层:分组统计 + 特征消融(给文章「居室与楼层,市场认多少」一节) ----
+print("\n== 按居室 ==")
+print(df.groupby("室").agg(n=("挂牌价(万)", "size"), 中位总价=("挂牌价(万)", "median"),
+                           中位面积=("面积(㎡)", "median"), 中位单价=("单价(元/平)", "median")).round(0).to_string())
+print("\n== 同面积档(50-90㎡)内按楼层位置看单价 ==")
+mid = df[(df["面积(㎡)"] >= 50) & (df["面积(㎡)"] < 90)]
+print(mid.groupby("楼层")["单价(元/平)"].agg(["size", "median"]).reindex(["低", "中", "高", "顶"]).to_string())
+
+print("\n== 消融:面积 → +居室 → +楼层(10 折 CV) ==")
+def reg_factory(cols_fn):
+    def f(tr, te):
+        Xtr, Xte = cols_fn(tr), cols_fn(te)
+        mu, sd = Xtr.mean(0), Xtr.std(0)
+        sd[sd < 1e-8] = 1.0
+        A = np.hstack([(Xtr - mu) / sd, np.ones((len(tr), 1))])
+        B = np.hstack([(Xte - mu) / sd, np.ones((len(te), 1))])
+        pen = np.eye(A.shape[1]) * 3.0
+        pen[-1, -1] = 0.0
+        c = np.linalg.solve(A.T @ A + pen, A.T @ lg[tr])
+        return np.clip(np.expm1(B @ c), 50, None)
+    return f
+
+la = np.log(df["面积(㎡)"].values)
+flv = df["楼层"].map({"高": 2, "中": 1, "低": 0, "顶": 2, "底": 0}).values.astype(float)
+for name, fn in [
+    ("面积 only", lambda tr: np.c_[la[tr]]),
+    ("面积+居室", lambda tr: np.c_[la[tr], df["室"].values[tr]]),
+    ("面积+居室+楼层档", lambda tr: np.c_[la[tr], df["室"].values[tr], (flv >= 2)[tr].astype(float), (flv == 1)[tr].astype(float)]),
+]:
+    m = cv(reg_factory(fn))
+    print(f"{name:14s} log-RMSE = {m:.4f} (±{np.expm1(m):.0%})")
