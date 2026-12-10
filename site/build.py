@@ -82,10 +82,19 @@ hr { border:0; border-top:1px solid var(--bd); margin:2.4em 0; }
 .attach h3 { margin:0 0 8px; font-size:1em; }
 .attach ul { margin:0; padding-left:20px; font-size:.92em; }
 .foot { margin-top:3em; color:var(--mut); font-size:14px; border-top:1px solid var(--bd); padding-top:16px; }
-.idx li { margin:14px 0; list-style:none; }
-.idx ul { padding:0; }
-.idx .sum { color:var(--mut); font-size:.92em; margin:2px 0 0; }
-.idx time { color:var(--mut); font-size:.86em; margin-right:10px; }
+.toc { width:100%; border-collapse:collapse; margin-top:20px; }
+.toc th { text-align:left; font-size:.85em; color:var(--mut); border-bottom:2px solid var(--bd);
+  background:none; padding:6px 10px; }
+.toc td { border-bottom:1px solid var(--bd); padding:12px 10px; vertical-align:top; background:none; }
+.toc td.date, .toc td.col { white-space:nowrap; color:var(--mut); font-size:.9em; }
+.toc td.tags { font-size:.85em; color:var(--mut); white-space:nowrap; }
+.toc .sum { color:var(--mut); font-size:.85em; max-width:440px; white-space:nowrap;
+  overflow:hidden; text-overflow:ellipsis; margin:3px 0 0; }
+@media (max-width:640px) {
+  .toc th:nth-child(3), .toc td:nth-child(3),
+  .toc th:nth-child(4), .toc td:nth-child(4) { display:none; }
+  .toc .sum { max-width:170px; }
+}
 """
 
 PAGE_TPL = """<!DOCTYPE html>
@@ -125,9 +134,12 @@ INDEX_TPL = """<!DOCTYPE html>
 <div class="wrap idx">
 <h1>文章</h1>
 <div class="meta">公众号同步更新 · 采集、分析与工程实践</div>
-<ul>
+<table class="toc">
+<thead><tr><th>日期</th><th>标题</th><th>栏目</th><th>标签</th></tr></thead>
+<tbody>
 {items}
-</ul>
+</tbody>
+</table>
 <div class="foot"><a href="/">ieoss.cn</a></div>
 </div>
 </body>
@@ -216,10 +228,11 @@ def build():
         open(os.path.join(page_dir, "index.html"), "w", encoding="utf-8").write(page)
 
         idx_items.append(
-            f'<li><time>{html.escape(str(fm.get("date", "")))}</time>'
-            f'<a href="/articles/{slug}/">{title}</a>'
-            f'<span class="chip" style="margin-left:8px">{COLUMNS_CN.get(a["col"], a["col"])}</span>'
-            f'<p class="sum">{html.escape(str(fm.get("summary", "")))}</p></li>')
+            f'<tr><td class="date">{html.escape(str(fm.get("date", "")))}</td>'
+            f'<td><a href="/articles/{slug}/">{title}</a>'
+            f'<p class="sum">{html.escape(str(fm.get("summary", "")))}</p></td>'
+            f'<td class="col">{COLUMNS_CN.get(a["col"], a["col"])}</td>'
+            f'<td class="tags">{html.escape(" · ".join(str(t) for t in tags))}</td></tr>')
         print(f"  + {slug}  ({len(attachments)} 附件)")
 
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(

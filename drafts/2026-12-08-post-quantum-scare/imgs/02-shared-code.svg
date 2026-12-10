@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="258.336pt" viewBox="0 0 516.6 258.336" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T17:50:01.130612</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 75.4992 139.413312
+L 210.0888 139.413312
+Q 219.1284 139.413312 219.1284 135.022464
+L 219.1284 89.162496
+Q 219.1284 84.771648 210.0888 84.771648
+L 75.4992 84.771648
+Q 66.4596 84.771648 66.4596 89.162496
+L 66.4596 135.022464
+Q 66.4596 139.413312 75.4992 139.413312
+z
+" clip-path="url(#pcb5c930998)" style="fill: #257de0; opacity: 0.12"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 316.5552 139.413312
+L 431.0568 139.413312
+Q 440.0964 139.413312 440.0964 135.022464
+L 440.0964 89.162496
+Q 440.0964 84.771648 431.0568 84.771648
+L 316.5552 84.771648
+Q 307.5156 84.771648 307.5156 89.162496
+L 307.5156 135.022464
+Q 307.5156 139.413312 316.5552 139.413312
+z
+" clip-path="url(#pcb5c930998)" style="fill: #dc3c3d; opacity: 0.12"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b0b0b" x="258.3" y="21.83616" transform="rotate(-0 258.3 21.83616)">对称加密：凯撒的移位</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #257de0" x="142.794" y="116.27248" transform="rotate(-0 142.794 116.27248)">凯撒（+3 加密）</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 281.457783 75.933107
+Q 228.167313 87.699032 177.060324 98.982869
+" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 181.397447 100.073449
+L 177.060324 98.982869
+L 180.535063 96.167519
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC'; text-anchor: start; fill: #0b0b0b" x="318.564" y="79.49208" transform="rotate(-0 318.564 79.49208)">A→D、B→E…</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #dc3c3d" x="373.806" y="116.27248" transform="rotate(-0 373.806 116.27248)">将军（−3 解密）</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 330.365271 123.340872
+Q 351.206692 112.092646 370.080343 101.906437
+" style="fill: none; stroke: #dc3c3d; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 365.610392 102.046201
+L 370.080343 101.906437
+L 367.510184 105.566257
+z
+" style="fill: #dc3c3d; stroke: #dc3c3d; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC'; text-anchor: start; fill: #0b0b0b" x="439.092" y="128.27928" transform="rotate(-0 439.092 128.27928)">倒移 3 位</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #0b0b0b" x="258.3" y="163.31904" transform="rotate(-0 258.3 163.31904)">密钥 3；字母表到 Z 绕回 A：取余数</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC'; text-anchor: middle; fill: #52514e" x="258.3" y="187.71264" transform="rotate(-0 258.3 187.71264)">死结："挪几位"怎么先安全告诉将军？</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcb5c930998">
+   <rect x="7.2" y="7.2" width="502.2" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>
