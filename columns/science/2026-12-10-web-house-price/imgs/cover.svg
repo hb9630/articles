@@ -19,7 +19,7 @@
   <rect width="900" height="400" fill="url(#bgGrad)"/>
   <!-- 标题 -->
   <text x="60" y="70" font-family="Noto Sans CJK SC, sans-serif" font-size="38" font-weight="bold" fill="#0b0b0b">经济下行，你的房子值多少？</text>
-  <text x="60" y="108" font-family="Noto Sans CJK SC, sans-serif" font-size="20" fill="#52514e">手把手：从网上找数据，算出自家房价</text>
+  <text x="60" y="108" font-family="Noto Sans CJK SC, sans-serif" font-size="20" fill="#52514e">手把手：用 CDP 抓小区数据，算出自家房价</text>
   <!-- 左卡:上次·分类 -->
   <g>
     <rect x="60" y="150" width="330" height="150" rx="12" fill="url(#card)"/>
@@ -49,7 +49,7 @@
     </g>
     <line x1="514" y1="272" x2="760" y2="272" stroke="#898781" stroke-width="1.6"/>
     <path d="M758 266 L770 272 L758 278 Z" fill="#898781"/>
-    <text x="514" y="292" font-family="Noto Sans CJK SC, sans-serif" font-size="14" fill="#52514e">31.7 万套北京真实成交（中位 294 万）</text>
+    <text x="514" y="292" font-family="Noto Sans CJK SC, sans-serif" font-size="14" fill="#52514e">2,964 套近邻成交（自家+周边 1.5km）</text>
   </g>
   <!-- 橙色焦点句 -->
   <text x="60" y="338" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="bold" fill="#eb6834">猜 300 万，成交 292 万——差多远，怎么算分？</text>
