@@ -1,6 +1,6 @@
 # 公众号文章仓库
 
-每日 1~2 篇公众号文章的写作与管理。所有指令与文章均使用简体中文。
+每日 1 篇公众号文章的写作与管理。所有指令与文章均使用简体中文
 
 ## 目录结构
 
@@ -13,7 +13,7 @@ posts/
 │   ├── science/         # 科普：讲透一个主题
 │   ├── news/            # 新闻综述：梳理事实、来源随文标注
 │   └── ads/             # 广告软文：推广与转化
-├── drafts/              # 未定栏目或未完成的草稿
+├── drafts/              # 写作中与未发布的稿子；发布日才挪进 columns/（官网不可见）
 └── templates/           # 各栏目写作模板
 ```
 
@@ -57,11 +57,22 @@ coverImage: imgs/cover.svg
 ## 每日写作流程
 
 1. **选题**：查看 `topics.md`，选定今日 1~2 题；临时想法随时补进选题池
-2. **建目录**：`columns/<主栏目>/YYYY-MM-DD-<slug>/`，从 `templates/<栏目>.md` 复制骨架
+2. **建目录**：`drafts/YYYY-MM-DD-<slug>/`，从 `templates/<栏目>.md` 复制骨架（先住草稿区，官网不可见）
 3. **写作**：按模板结构展开，status: draft
 4. **配图**：按需调用 baoyu-article-illustrator 技能，图存入该文 `imgs/`
 5. **定稿**：status 改为 ready，视情况在 topics.md 勾掉该题
 6. **提交**：commit 并 push 到 `git@big2:repository/posts.git`（main 分支）
+7. **发布日双发**：公众号群发后 `git mv drafts/<slug> columns/<主栏目>/`，commit push，再跑 `sh site/deploy.sh` 同步官网
+
+## 官网双发（ieoss.cn/articles）
+
+官网文章专栏与公众号同步，纯静态直读磁盘，构建发布全在仓库内：
+
+- **收录规则**：`site/build.py` 只收录 `columns/` 下的文章——未发布稿放 `drafts/`，官网自然不可见
+- **只放最终文章**：每篇只带 `article.md` + `imgs/` 配图，源数据/大文件不上官网；`video/` 不进 git（.gitignore）
+- **附件**：文章若带 `scripts/lianjia/` 式工具包，构建时自动打 zip 挂页面下载卡片（浏览器直下，无需专门下载位）
+- **发布**：amdr9 上 `sh site/deploy.sh` —— 构建 + rsync 到 `tx:/var/www/articles`（nginx 已配 `^~ /articles/` 静态别名，平时不用动）
+- markdown 渲染库 vendor 在 `site/vendor/`，任何机器零依赖可跑
 
 ## 文风要求（沿用已发文章的基线）
 
