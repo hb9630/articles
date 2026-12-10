@@ -130,22 +130,4 @@ fig.tight_layout()
 fig.savefig(f"{OUT}/04-scores.png")
 plt.close(fig)
 
-# ---------- 05 2006-2010 年中位价 ----------
-ys = df.groupby("YrSold")["SalePrice"].agg(["count", "median"])
-fig, ax = plt.subplots(figsize=(7.2, 3.9), dpi=150)
-ax.plot(ys.index, ys["median"] / 1000, color=BLUE, lw=2, marker="o", ms=8,
-        markerfacecolor="#fcfcfb", markeredgewidth=2, markeredgecolor=BLUE)
-for yr, row in ys.iterrows():
-    ax.annotate(f"{row['median'] / 1000:.0f}", xy=(yr, row["median"] / 1000),
-                xytext=(0, 9), textcoords="offset points", ha="center", fontsize=10, color=INK)
-ax.set_xticks(ys.index, [f"{int(yr)} 年\n({int(c)} 套)" for yr, c in zip(ys.index, ys["count"])])
-ax.set_ylabel("年度成交价中位数(千美元)")
-ax.set_ylim(145, 175)
-ax.set_title("数据自带一次真实下行:次贷危机中的大学城(2006→2010 中位数 −5.5%)",
-             loc="left", pad=10)
-style(ax)
-fig.tight_layout()
-fig.savefig(f"{OUT}/05-years.png")
-plt.close(fig)
-
 print("done:", OUT)
