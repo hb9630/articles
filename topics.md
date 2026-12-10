@@ -7,7 +7,7 @@
 
 ## 已成文
 
-- 2026-12-10 经济下行，你的房子值多少？——手把手：用 CDP 抓小区数据，算出自家房价（分类 vs 回归开篇；主线=CDP+agent 抓自家与周边 1.5km 小区成交；链家数据集圈出 2,964 套片区实算阶梯 0.428→0.181，近邻小数据赢全市 0.291；留一预测 317 vs 真实 375 万；单价列泄漏实验 0.0001） — [drafts/2026-12-10-web-house-price/article.md](columns/science/2026-12-10-web-house-price/article.md) `[栏] science`
+- 2026-12-10 经济下行，你的房子值多少？——从猜生死到猜数字（分类 vs 回归主线；Kaggle House Prices/Ames 1460 套实算：RMSE/log 尺子、质量分台阶 8.6 倍、方法阶梯 0.399→0.127、榜单 0.00001 抄答案=数据泄漏；CDP 抓挂牌线已放弃，git 历史可查） — [columns/science/2026-12-10-house-price-regression/article.md](columns/science/2026-12-10-house-price-regression/article.md) `[栏] science`
 - 2026-12-08 后量子时代要提前到来，你的钱包还安全吗？ — [drafts/2026-12-08-post-quantum-scare/article.md](columns/science/2026-12-08-post-quantum-scare/article.md) `[栏] science`
 - 2026-11-24 黎曼猜想：一道悬赏百万美元的题，悬了 167 年 — [drafts/2026-11-24-riemann-hypothesis/article.md](columns/science/2026-11-24-riemann-hypothesis/article.md) `[栏] science`
 - 2026-11-24 AI 的前沿与现实 — [drafts/2026-11-24-ai-frontier-and-reality/article.md](columns/news/2026-11-24-ai-frontier-and-reality/article.md) `[栏] news × 社评`

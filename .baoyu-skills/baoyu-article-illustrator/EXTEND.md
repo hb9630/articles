@@ -6,8 +6,8 @@ watermark:
   position: bottom-right
   opacity: 0.7
 preferred_style:
-  name: sketch-notes
-  description: "Warm cream paper, black hand-drawn lines, soft pastel blocks — educational infographic feel"
+  name: null
+  description: ""
 default_output_dir: imgs-subdir
 language: zh
 preferred_image_backend: auto
