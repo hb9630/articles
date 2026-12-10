@@ -170,6 +170,21 @@ def build():
         if os.path.isdir(imgs_src):
             shutil.copytree(imgs_src, os.path.join(page_dir, "imgs"), dirs_exist_ok=True)
 
+        # 例外：文章自带工具包（如 scripts/lianjia 四件套）打成 zip 挂页面，浏览器直下
+        tool_src = os.path.join(a["src"], "scripts", "lianjia")
+        if os.path.isdir(tool_src):
+            zpath = os.path.join(page_dir, "lianjia-scripts.zip")
+            if os.path.isfile(zpath):
+                os.remove(zpath)
+            import zipfile
+            with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as zf:
+                for root, dirs, files in os.walk(tool_src):
+                    dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git")]
+                    for f in sorted(files):
+                        absf = os.path.join(root, f)
+                        zf.write(absf, os.path.relpath(absf, tool_src))
+            attachments.append(("lianjia-scripts.zip", human_size(os.path.getsize(zpath))))
+
         cover = ""
         ci = str(fm.get("coverImage", ""))
         if ci and os.path.isfile(os.path.join(page_dir, ci)):
@@ -185,6 +200,14 @@ def build():
         body_html = markdown.markdown(a["body"], extensions=["tables", "fenced_code"])
 
         attach_html = ""
+        if attachments:
+            lis = "\n".join(
+                f'<li><a href="{html.escape(r)}" download>{html.escape(r)}</a>'
+                f'<span style="color:var(--mut);font-size:.85em"> ({s})</span></li>'
+                for r, s in attachments)
+            attach_html = (f'<div class="attach"><h3>附件下载</h3><ul>\n{lis}\n</ul>'
+                           f'<p style="color:var(--mut);font-size:.85em;margin:8px 0 0">'
+                           f'解压后先读《使用说明.md》，双击 start.bat 即可。</p></div>')
 
         title = html.escape(str(fm.get("title", slug)))
         desc = html.escape(str(fm.get("summary", "")))
