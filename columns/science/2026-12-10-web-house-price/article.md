@@ -18,13 +18,43 @@ coverImage: imgs/cover.svg
 
 这次的题目，是你的房子值多少钱。这篇从抓数据讲到出估价，全程动手。为了每个数字可查可算，演示用的数据来自一份公开的链家成交数据集（31.9 万套北京二手房，2011–2017），我们从里面圈出**一个真实小区加它周围 1.5 公里内的邻居小区**，当作「你用本文方法抓回来的数据」，共 2,964 套——先说怎么抓。
 
-## 第一步：用 CDP 把小区数据拿回来
+## 第一步：启动 CDP，把小区数据拿回来
 
-房产网站每套成交过的房子都有一页：成交价、面积、户型、楼层、建造年代、成交日期，白纸黑字挂着。**挂牌价是愿望，成交价才是答案**——所以要抓的是「成交记录」，不是「在售列表」。
+房产网站每套成交过的房子都有一页：成交价、面积、户型、楼层、建造年代、成交日期，白纸黑字挂着。**挂牌价是愿望，成交价才是答案**——要抓的是「成交记录」，不是「在售列表」。
 
-为什么用 CDP（Chrome DevTools Protocol，浏览器调试协议）而不是直接写爬虫脚本？因为这些页面是 JavaScript 动态渲染的，还带反爬；而 CDP 是**让程序接管一个真的浏览器**——和你日常用的那个 Chrome 是同一个，它看到的页面和你看到的完全一样，网站很难分辨。AI agent 的加入让这件事变成说人话：「打开链家成交页，搜XX小区，把每一行的成交价、面积、户型、楼层、成交日期读进表格，翻页，直到读完。」agent 操纵浏览器点搜索、等加载、读 DOM、存一行、点下一页，循环到尾。
+为什么用 CDP（Chrome DevTools Protocol，浏览器调试协议）而不是直接写爬虫？因为这些页面是 JavaScript 动态渲染的、还带反爬；CDP 则是**让程序接管一个真的浏览器**——就是你桌面那个 Chrome，它看到的页面和你看到的完全一样。整套工具 Windows 全自带：PowerShell + .NET 的 WebSocket 类，一行代码都不用装。
 
-附近小区照方抓药：地图上以自家为圆心画 1.5 公里（走路 20 分钟的范围），圈内的小区逐个来一遍。分寸三条：只读公开页面；放慢速度（每页停两三秒，别高频请求）；个人研究自用。最后抓回来的表长这样（真实数据）：
+**启动，一条命令。**关键细节：`--remote-debugging-port` 只对**全新实例**生效——Chrome 已经在跑时，新命令只会往旧窗口塞个标签页，端口起不来。所以给抓数据的 Chrome 单开一个用户目录：
+
+```powershell
+$chrome = "C:\Program Files\Google\Chrome\Application\chrome.exe"
+Start-Process $chrome -ArgumentList "--remote-debugging-port=9222",
+    "--user-data-dir=$env:TEMP\lianjia-cdp-profile", "--window-size=1250,900", "about:blank"
+Start-Sleep 4
+Invoke-RestMethod http://127.0.0.1:9222/json/version   # 返回浏览器版本 = CDP 已就绪
+```
+
+**对话三步。**HTTP 拿标签页列表 → WebSocket 连上某个标签页（Windows 自带的 `[System.Net.WebSockets.ClientWebSocket]`，零依赖）→ 从此一问一答发 JSON 命令。封装一次，后面全是排列组合：
+
+```powershell
+$tab = Invoke-RestMethod http://127.0.0.1:9222/json | Where-Object type -eq 'page' | Select-Object -First 1
+$ws  = [System.Net.WebSockets.ClientWebSocket]::new()
+$ws.ConnectAsync([Uri]$tab.webSocketDebuggerUrl, [Threading.CancellationToken]::None).Wait()
+
+function Invoke-InPage([string]$js) {          # 在页面里执行 JS 并取回返回值
+    Send-Cdp "Runtime.evaluate" @{ expression = $js; returnByValue = $true }
+}
+Send-Cdp "Page.navigate" @{ url = "https://bj.lianjia.com/chengjiao/" }   # 打开北京成交频道
+Invoke-InPage "document.title"    # → "北京二手房成交_北京二手房成交价格..."
+```
+
+（`Send-Cdp` 是往 WebSocket 写一个 JSON、等对应 id 的回包，十几行标准代码，完整版见文末任务书。）
+
+**导航后先看落点。**链家对新开的浏览器常弹滑块验证或要求登录——`location.href` 里出现 `captcha` / `forbidden` / `passport` 就停下，**喊用户来窗口里手动点掉**。这一步设计上就该人来：真人过验证、留下 Cookie，agent 只负责等待和继续，绝不自动绕过。这也是整套流程「真实」的底气——用的就是你的浏览器、你的登录态。
+
+**读一页。**成交列表是重复结构，每行一套房。别写死 CSS 选择器（改版就失效），让 agent 在页面里按**文本模式**抽字段——价格 `(\d+)万`、面积 `(\d+)平米`、户型 `(\d+)室(\d+)厅`、楼层 `(高|中|低|顶|底)…(\d+)层`、年代 `(19|20)\d\d年建`——解析不出的原样存 `innerText` 进备注列，宁可多存不丢行。翻页规律是 URL 里的 `pg2`、`pg3`，每页**停 2–5 秒随机**，直到翻完；换下一个小区前停 10 秒。
+
+附近小区怎么选：以自家为圆心 1.5 公里（走路 20 分钟），圈内小区逐个来一遍——名字让用户在链家地图上念给你就行。分寸三条：只读公开成交页；限速；个人研究自用。最后抓回来的表长这样（本文演示用真实数据）：
 
 | 成交日期 | 总价(万) | 面积(㎡) | 户型 | 楼层 | 建造年代 |
 |---|---|---|---|---|---|
@@ -86,6 +116,7 @@ coverImage: imgs/cover.svg
 
 1. 演示数据：Kaggle 数据集「Housing price in Beijing」（ruiqurm/lianjia，318,851 套链家北京二手房成交，2011–2017，26 列，含每套的原始成交页网址）；本文圈定的「片区」= 其中一个小区及其 1.5km 内小区，共 2,964 套（清洗后），划定与选取脚本见 `scripts/analyze_local.py`。
 2. 本文全部成绩（0.428/0.345/0.301/0.188/0.181/0.291/0.0001 及留一预测 317/375 万）由作者对上述数据实算得出：10 折交叉验证、种子 42，脚本存档于本目录 `scripts/`，数据可用 `kaggle datasets download ruiqurm/lianjia` 复现。
+3. 抓取实操：完整任务书《用 CDP 抓取自家小区及周边小区的链家成交数据》（`agent-task-fetch-lianjia.md`，与本文件同目录）——含 PowerShell 零依赖完整代码、验证码人工介入协议、字段解析策略与分寸红线，可直接交给 Windows 上的 AI agent 执行。
 
 ***
 
