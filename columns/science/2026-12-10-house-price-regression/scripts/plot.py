@@ -69,26 +69,25 @@ fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
 plt.close(fig)
 
-# ---------- 03 两列模型:散点按质量分档 + 三条平行模型线 ----------
-fig, ax = plt.subplots(figsize=(7.2, 4.6), dpi=150)
-q = df["OverallQual"].values
-bins = [(1, 4, "#86b6ef", "质量 1–4 分"), (5, 7, "#2a78d6", "质量 5–7 分"), (8, 10, "#104281", "质量 8–10 分")]
-for lo, hi, col, lab in bins:
-    m = (q >= lo) & (q <= hi)
-    ax.scatter(df["GrLivArea"][m], y[m] / 1e4, s=13, color=col, alpha=0.45, lw=0, label=f"{lab}（{m.sum()} 套）")
+# ---------- 03 两列模型:三档质量各一格,同斜率不同高度 ----------
+fig, axes = plt.subplots(1, 3, figsize=(10.8, 4.2), dpi=150, sharey=True)
+bins = [(1, 4, "质量 1–4 分", 4), (5, 7, "质量 5–7 分", 6), (8, 10, "质量 8–10 分", 8)]
 xx = np.linspace(300, 4500, 50)
-for qq, dy in [(4, 0), (6, 0), (8, 0)]:
+for ax, (lo, hi, lab, qq) in zip(axes, bins):
+    m = (df["OverallQual"] >= lo) & (df["OverallQual"] <= hi)
+    ax.scatter(df["GrLivArea"][m], y[m] / 1e4, s=12, color="#3987e5", alpha=0.45, lw=0)
     yy = (180000 + 32800 * (qq - 6.1) + 56 * (xx - 1515)) / 1e4
-    ax.plot(xx, yy, color="#0b0b0b", lw=1.8, ls=(0, (5, 3)))
-    ax.text(4560, yy[-1], f"质量{qq}分", fontsize=9.5, color="#0b0b0b", va="center")
-ax.text(2450, 74, "三条线斜率相同：面积每 +1 平方英尺 +56 美元\n高度差来自质量分：每 +1 分 +32,800 美元", fontsize=10, color="#52514e")
-ax.set_xlim(300, 5100)
-ax.legend(loc="upper left", frameon=False, fontsize=9.5, title="", title_fontsize=9)
-ax.set_xlabel("居住面积（平方英尺）")
-ax.set_ylabel("成交价（万美元）")
-ax.set_title("两列算式的样子：面积定斜率，质量分定高度", loc="left", pad=10)
-style(ax)
-fig.tight_layout()
+    ax.plot(xx, yy, color="#0b0b0b", lw=2, ls=(0, (5, 3)))
+    ax.set_title(f"{lab}（{m.sum()} 套）", fontsize=11.5, loc="left")
+    ax.set_xlabel("面积（平方英尺）")
+    ax.set_xlim(300, 4600)
+    ax.set_ylim(0, 80)
+    style(ax)
+axes[0].set_ylabel("成交价（万美元）")
+fig.suptitle("三格的线斜率相同（面积每 +1 平方英尺 +56 美元），整体高度一档比一档高（质量每 +1 分 +32,800）",
+             x=0.02, ha="left", fontsize=12)
+fig.tight_layout(rect=(0, 0, 1, 0.90))
 fig.savefig(f"{OUT}/03-area-scatter.png")
 plt.close(fig)
 
+print("done:", OUT)
