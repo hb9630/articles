@@ -48,7 +48,7 @@ def style(ax, ygrid=True):
 
 # ---------- 01 房价直方图(右偏) ----------
 fig, ax = plt.subplots(figsize=(7.2, 4.2), dpi=150)
-ax.hist(y / 1e4, bins=40, color="#3987e5", edgecolor="#fcfcfb", lw=0.6)
+ax.hist(y / 1e4, bins=np.arange(0, 81, 1), color="#3987e5", edgecolor="#fcfcfb", lw=0.6)
 mean_v, med_v = y.mean() / 1e4, np.median(y) / 1e4
 peak = ax.get_ylim()[1]
 # 半高参考线:钉在横轴上的两个「值」,不再画成穿透的竖线
