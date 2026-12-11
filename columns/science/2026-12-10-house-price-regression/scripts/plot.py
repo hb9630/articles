@@ -69,24 +69,6 @@ fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
 plt.close(fig)
 
-# ---------- 02 OverallQual 分组中位价 ----------
-g = df.groupby("OverallQual")["SalePrice"].agg(["count", "median"])
-fig, ax = plt.subplots(figsize=(7.2, 4.2), dpi=150)
-xs = g.index.values
-vals = g["median"].values / 1e4
-ax.bar(xs, vals, color=BLUE, width=0.72)
-for x, v in zip(xs, vals):
-    ax.text(x, v + 0.8, f"{v:.1f}", ha="center", fontsize=9, color=INK)
-ax.set_xticks(xs, [f"{q} 分\n({g.loc[q, 'count']} 套)" for q in xs])
-ax.set_xlabel("OverallQual 整体建造与装修质量评分(1–10,验收员打的分)")
-ax.set_ylabel("组内成交价中位数(万美元)")
-ax.set_title("先按质量分组,再数中位数:一道 8.6 倍的台阶", loc="left", pad=10)
-ax.set_ylim(0, 48)
-style(ax)
-fig.tight_layout()
-fig.savefig(f"{OUT}/02-qual-price.png")
-plt.close(fig)
-
 # ---------- 03 两列模型:散点按质量分档 + 三条平行模型线 ----------
 fig, ax = plt.subplots(figsize=(7.2, 4.6), dpi=150)
 q = df["OverallQual"].values
@@ -110,27 +92,3 @@ fig.tight_layout()
 fig.savefig(f"{OUT}/03-area-scatter.png")
 plt.close(fig)
 
-# ---------- 04 基线成绩单 ----------
-names = ["全猜均值\n(一个数都不看)", "全猜中位数", "只用面积\n一条直线", "按质量分组\n猜组中位数",
-         "质量×面积档\n猜组中位数", "全特征\n线性回归"]
-vals = [0.4067, 0.3991, 0.2860, 0.2304, 0.2064, 0.1268]
-pct = [f"±{np.expm1(v):.0%}" for v in vals]
-fig, ax = plt.subplots(figsize=(7.2, 4.6), dpi=150)
-ys_ = np.arange(len(names))[::-1]
-ax.barh(ys_, vals, height=0.62, color=BLUE)
-for yy, v, p in zip(ys_, vals, pct):
-    ax.text(v + 0.006, yy, f"{v:.3f}  ({p})", va="center", fontsize=10, color=INK)
-ax.set_yticks(ys_, names)
-ax.set_xlim(0, 0.53)
-ax.set_xlabel("log-RMSE(越低越好;括号内 ≈ 典型偏差幅度)")
-ax.axvline(0.10, color=MUTED, lw=1.4, ls=(0, (4, 3)))
-ax.text(0.101, 5.35, "0.10 = 高手线(±11%)", fontsize=9.5, color=INK2)
-ax.set_title("六种猜法的期末成绩:特征用得越多,猜得越准", loc="left", pad=10)
-style(ax, ygrid=False)
-ax.grid(axis="x", color=GRID, lw=0.7)
-ax.set_axisbelow(True)
-fig.tight_layout()
-fig.savefig(f"{OUT}/04-scores.png")
-plt.close(fig)
-
-print("done:", OUT)
