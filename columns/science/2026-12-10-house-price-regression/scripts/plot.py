@@ -94,17 +94,10 @@ A = np.vstack([np.ones(len(df)), df["GrLivArea"]]).T
 coef, *_ = np.linalg.lstsq(A, y, rcond=None)
 xx = np.array([0, df["GrLivArea"].max()])
 ax.plot(xx, (coef[0] + coef[1] * xx) / 1e4, color=BLUE, lw=2)
-out = df[(df["GrLivArea"] > 4000) & (df["SalePrice"] < 300000)]
-ax.scatter(out["GrLivArea"], out["SalePrice"] / 1e4, s=52, facecolor="none",
-           edgecolor=ORANGE, lw=1.8, zorder=5)
-ax.annotate("4,676 平方英尺\n只卖 18.5 万", xy=(4676, 18.475), xytext=(3620, 38.0),
-            fontsize=10, color=ORANGE, arrowprops=dict(arrowstyle="-", color=ORANGE, lw=1))
-ax.annotate("5,642 平方英尺\n16 万", xy=(5642, 16.0), xytext=(5000, 28.8),
-            fontsize=10, color=ORANGE, arrowprops=dict(arrowstyle="-", color=ORANGE, lw=1))
 ax.text(150, 70, "一条最朴素的直线:每多 1 平方英尺 ≈ +107 美元", fontsize=10.5, color=INK2)
 ax.set_xlabel("GrLivArea 地上居住面积(平方英尺;1,000 平方英尺 ≈ 93 平方米)")
 ax.set_ylabel("成交价(万美元)")
-ax.set_title("面积与价格:大体上一条直线,外加两个讲道理的例外", loc="left", pad=10)
+ax.set_title("面积与价格:一条直线穿过 1460 个点", loc="left", pad=10)
 style(ax)
 fig.tight_layout()
 fig.savefig(f"{OUT}/03-area-scatter.png")
