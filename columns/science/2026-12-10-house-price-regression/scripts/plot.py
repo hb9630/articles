@@ -48,8 +48,8 @@ def style(ax, ygrid=True):
 
 # ---------- 01 房价直方图(右偏) ----------
 fig, ax = plt.subplots(figsize=(7.2, 4.2), dpi=150)
-ax.hist(y / 1000, bins=40, color="#3987e5", edgecolor="#fcfcfb", lw=0.6)
-mean_v, med_v = y.mean() / 1000, np.median(y) / 1000
+ax.hist(y / 1e4, bins=40, color="#3987e5", edgecolor="#fcfcfb", lw=0.6)
+mean_v, med_v = y.mean() / 1e4, np.median(y) / 1e4
 peak = ax.get_ylim()[1]
 # 半高参考线:钉在横轴上的两个「值」,不再画成穿透的竖线
 ax.vlines(med_v, 0, peak * 0.52, color=MUTED, lw=1.6, ls=(0, (4, 3)))
@@ -57,11 +57,11 @@ ax.vlines(mean_v, 0, peak * 0.52, color=ORANGE, lw=2)
 ax.plot([med_v], [0], marker="v", color=MUTED, ms=10, clip_on=False, zorder=6)
 ax.plot([mean_v], [0], marker="v", color=ORANGE, ms=10, clip_on=False, zorder=6)
 # 轴下直接标值:中位数的文字往左排、均值的文字往右排,同一行不会叠
-ax.text(med_v - 8, -0.16, "中位数 16.3 万\n(一半的房子更便宜) ▲", ha="right", va="top",
+ax.text(med_v - 1.2, -0.16, "中位数 16.3 万\n(一半的房子更便宜) ▲", ha="right", va="top",
         transform=ax.get_xaxis_transform(), color="#52514e", fontsize=10.5, linespacing=1.5)
-ax.text(mean_v + 8, -0.16, "▲ 均值 18.1 万\n(被豪宅尾巴拉高)", ha="left", va="top",
+ax.text(mean_v + 1.2, -0.16, "▲ 均值 18.1 万\n(被豪宅尾巴拉高)", ha="left", va="top",
         transform=ax.get_xaxis_transform(), color=ORANGE, fontsize=10.5, linespacing=1.5)
-ax.set_xlabel("成交价(千美元)")
+ax.set_xlabel("成交价(万美元)")
 ax.set_ylabel("套数")
 ax.set_title("1460 套房的成交价分布:尾巴拖向右边,均值被拽过中位数", loc="left", pad=10)
 style(ax)
@@ -73,15 +73,15 @@ plt.close(fig)
 g = df.groupby("OverallQual")["SalePrice"].agg(["count", "median"])
 fig, ax = plt.subplots(figsize=(7.2, 4.2), dpi=150)
 xs = g.index.values
-vals = g["median"].values / 1000
+vals = g["median"].values / 1e4
 ax.bar(xs, vals, color=BLUE, width=0.72)
 for x, v in zip(xs, vals):
-    ax.text(x, v + 8, f"{v * 1000:,.0f}", ha="center", fontsize=9, color=INK)
+    ax.text(x, v + 0.8, f"{v:.1f}", ha="center", fontsize=9, color=INK)
 ax.set_xticks(xs, [f"{q} 分\n({g.loc[q, 'count']} 套)" for q in xs])
 ax.set_xlabel("OverallQual 整体建造与装修质量评分(1–10,验收员打的分)")
-ax.set_ylabel("组内成交价中位数(千美元)")
+ax.set_ylabel("组内成交价中位数(万美元)")
 ax.set_title("先按质量分组,再数中位数:一道 8.6 倍的台阶", loc="left", pad=10)
-ax.set_ylim(0, 480)
+ax.set_ylim(0, 48)
 style(ax)
 fig.tight_layout()
 fig.savefig(f"{OUT}/02-qual-price.png")
@@ -89,21 +89,21 @@ plt.close(fig)
 
 # ---------- 03 面积散点 + 回归线 + 离群点 ----------
 fig, ax = plt.subplots(figsize=(7.2, 4.4), dpi=150)
-ax.scatter(df["GrLivArea"], y / 1000, s=14, color="#86b6ef", alpha=0.55, lw=0)
+ax.scatter(df["GrLivArea"], y / 1e4, s=14, color="#86b6ef", alpha=0.55, lw=0)
 A = np.vstack([np.ones(len(df)), df["GrLivArea"]]).T
 coef, *_ = np.linalg.lstsq(A, y, rcond=None)
 xx = np.array([0, df["GrLivArea"].max()])
-ax.plot(xx, (coef[0] + coef[1] * xx) / 1000, color=BLUE, lw=2)
+ax.plot(xx, (coef[0] + coef[1] * xx) / 1e4, color=BLUE, lw=2)
 out = df[(df["GrLivArea"] > 4000) & (df["SalePrice"] < 300000)]
-ax.scatter(out["GrLivArea"], out["SalePrice"] / 1000, s=52, facecolor="none",
+ax.scatter(out["GrLivArea"], out["SalePrice"] / 1e4, s=52, facecolor="none",
            edgecolor=ORANGE, lw=1.8, zorder=5)
-ax.annotate("4,676 平方英尺\n只卖 18.5 万", xy=(4676, 184.75), xytext=(3620, 380),
+ax.annotate("4,676 平方英尺\n只卖 18.5 万", xy=(4676, 18.475), xytext=(3620, 38.0),
             fontsize=10, color=ORANGE, arrowprops=dict(arrowstyle="-", color=ORANGE, lw=1))
-ax.annotate("5,642 平方英尺\n16 万", xy=(5642, 160), xytext=(5000, 288),
+ax.annotate("5,642 平方英尺\n16 万", xy=(5642, 16.0), xytext=(5000, 28.8),
             fontsize=10, color=ORANGE, arrowprops=dict(arrowstyle="-", color=ORANGE, lw=1))
-ax.text(150, 700, "一条最朴素的直线:每多 1 平方英尺 ≈ +107 美元", fontsize=10.5, color=INK2)
+ax.text(150, 70, "一条最朴素的直线:每多 1 平方英尺 ≈ +107 美元", fontsize=10.5, color=INK2)
 ax.set_xlabel("GrLivArea 地上居住面积(平方英尺;1,000 平方英尺 ≈ 93 平方米)")
-ax.set_ylabel("成交价(千美元)")
+ax.set_ylabel("成交价(万美元)")
 ax.set_title("面积与价格:大体上一条直线,外加两个讲道理的例外", loc="left", pad=10)
 style(ax)
 fig.tight_layout()
