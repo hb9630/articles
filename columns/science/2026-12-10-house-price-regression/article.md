@@ -1,5 +1,5 @@
 ---
-title: 一起学AI之3回归预测：你的房子值多少钱？
+title: 数据洞察与回归预测-你的房价还好吗
 slug: house-price-regression
 date: 2026-12-10
 column: science
