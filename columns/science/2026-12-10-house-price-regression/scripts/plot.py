@@ -86,7 +86,7 @@ cb.outline.set_visible(False)
 cb.ax.tick_params(color="#898781", labelcolor="#52514e")
 ax.set_xlabel("居住面积（平方英尺）")
 ax.set_ylabel("成交价（万美元）")
-ax.set_title("一套房一个点：往右面积大，颜色深质量高，点大地下室大", loc="left", pad=10)
+ax.set_title("直觉全对：越大越贵、越好越贵，点大的也贵", loc="left", pad=10)
 style(ax, ygrid=False)
 ax.grid(axis="x", color=GRID, lw=0.7)
 ax.set_axisbelow(True)
@@ -108,7 +108,7 @@ for ax, (lo, hi, lab, qq) in zip(axes, bins):
     ax.set_ylim(0, 80)
     style(ax)
 axes[0].set_ylabel("成交价（万美元）")
-fig.suptitle("三格的线斜率相同（面积每 +1 平方英尺 +56 美元），整体高度一档比一档高（质量每 +1 分 +32,800）",
+fig.suptitle("三格里的线斜率一模一样，高度一档比一档高：面积每大 1 平方英尺 +56 美元，质量每高 1 分 +32,800",
              x=0.02, ha="left", fontsize=12)
 fig.tight_layout(rect=(0, 0, 1, 0.90))
 fig.savefig(f"{OUT}/03-area-scatter.png")
