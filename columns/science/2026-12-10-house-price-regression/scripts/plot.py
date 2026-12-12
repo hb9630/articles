@@ -69,6 +69,42 @@ fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
 plt.close(fig)
 
+# ---------- 02 挑列:一图四列(位置=面积×价格,颜色=质量,大小=地下室,形状=壁炉) ----------
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.lines import Line2D
+fig, ax = plt.subplots(figsize=(8.2, 4.8), dpi=150)
+blues_cut = LinearSegmentedColormap.from_list("blues_cut", plt.cm.Blues(np.linspace(0.30, 1.0, 256)))
+bsmt = df["TotalBsmtSF"].fillna(0)
+quart = pd.qcut(bsmt.rank(method="first"), 4, labels=False)  # 四分位分箱,与正文面积分组表同口径
+size_map = {0: 12, 1: 18, 2: 27, 3: 46}
+size = quart.map(size_map).values.astype(float)
+fp = (df["Fireplaces"].fillna(0) > 0).values
+for marker, m in (("s", ~fp), ("o", fp)):  # 无壁炉(方)先画垫底,有壁炉(圆)后画
+    order = np.argsort(-size[m])  # 组内大点垫底,小点后画少被盖
+    ax.scatter(df["GrLivArea"].values[m][order], y[m][order] / 1e4, c=df["OverallQual"].values[m][order],
+               cmap=blues_cut, s=size[m][order], marker=marker, alpha=0.55,
+               vmin=1, vmax=10, edgecolors="#fcfcfb", linewidths=0.4)
+cb = fig.colorbar(plt.cm.ScalarMappable(cmap=blues_cut, norm=plt.Normalize(1, 10)), ax=ax, pad=0.02)
+cb.set_label("质量分（1–10）")
+cb.outline.set_visible(False)
+cb.ax.tick_params(color="#898781", labelcolor="#52514e")
+mid = "#8fb3de"
+handles = [Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=8, label="有壁炉（圆）"),
+           Line2D([], [], marker="s", ls="", mfc=mid, mec="none", ms=8, label="无壁炉（方）"),
+           Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=np.sqrt(12), label="地下室最小 1/4"),
+           Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=np.sqrt(18), label="次小"),
+           Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=np.sqrt(27), label="次大"),
+           Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=np.sqrt(46), label="最大 1/4")]
+ax.legend(handles=handles, loc="upper left", frameon=False, fontsize=9.5, labelcolor="#52514e")
+ax.set_xlabel("居住面积（平方英尺）")
+ax.set_ylabel("成交价（万美元）")
+ax.set_title("一套房一个点，一张图装四列：往右面积大、色深质量高、点大地下室大、圆点有壁炉", loc="left", pad=10)
+style(ax, ygrid=False)
+ax.grid(axis="x", color=GRID, lw=0.7)
+ax.set_axisbelow(True)
+fig.savefig(f"{OUT}/02-pick-scatter.png")
+plt.close(fig)
+
 # ---------- 03 两列模型:三档质量各一格,同斜率不同高度 ----------
 fig, axes = plt.subplots(1, 3, figsize=(10.8, 4.2), dpi=150, sharey=True)
 bins = [(1, 4, "质量 1–4 分", 4), (5, 7, "质量 5–7 分", 6), (8, 10, "质量 8–10 分", 8)]
