@@ -69,36 +69,19 @@ fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
 plt.close(fig)
 
-# ---------- 02 挑列:一图四列(位置=面积×价格,颜色=质量,大小=地下室,形状=壁炉) ----------
+# ---------- 02 挑列:面积×价格散点,颜色深浅=质量分(三元素) ----------
 from matplotlib.colors import LinearSegmentedColormap
-from matplotlib.lines import Line2D
-fig, ax = plt.subplots(figsize=(8.2, 4.8), dpi=150)
+fig, ax = plt.subplots(figsize=(7.6, 4.6), dpi=150)
 blues_cut = LinearSegmentedColormap.from_list("blues_cut", plt.cm.Blues(np.linspace(0.30, 1.0, 256)))
-bsmt = df["TotalBsmtSF"].fillna(0)
-quart = pd.qcut(bsmt.rank(method="first"), 4, labels=False)  # 四分位分箱,与正文面积分组表同口径
-size_map = {0: 12, 1: 18, 2: 27, 3: 46}
-size = quart.map(size_map).values.astype(float)
-fp = (df["Fireplaces"].fillna(0) > 0).values
-for marker, m in (("s", ~fp), ("o", fp)):  # 无壁炉(方)先画垫底,有壁炉(圆)后画
-    order = np.argsort(-size[m])  # 组内大点垫底,小点后画少被盖
-    ax.scatter(df["GrLivArea"].values[m][order], y[m][order] / 1e4, c=df["OverallQual"].values[m][order],
-               cmap=blues_cut, s=size[m][order], marker=marker, alpha=0.55,
-               vmin=1, vmax=10, edgecolors="#fcfcfb", linewidths=0.4)
-cb = fig.colorbar(plt.cm.ScalarMappable(cmap=blues_cut, norm=plt.Normalize(1, 10)), ax=ax, pad=0.02)
+sc = ax.scatter(df["GrLivArea"], y / 1e4, c=df["OverallQual"], cmap=blues_cut,
+                s=16, alpha=0.8, lw=0, vmin=1, vmax=10)
+cb = fig.colorbar(sc, ax=ax, pad=0.02)
 cb.set_label("质量分（1–10）")
 cb.outline.set_visible(False)
 cb.ax.tick_params(color="#898781", labelcolor="#52514e")
-mid = "#8fb3de"
-handles = [Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=8, label="有壁炉（圆）"),
-           Line2D([], [], marker="s", ls="", mfc=mid, mec="none", ms=8, label="无壁炉（方）"),
-           Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=np.sqrt(12), label="地下室最小 1/4"),
-           Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=np.sqrt(18), label="次小"),
-           Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=np.sqrt(27), label="次大"),
-           Line2D([], [], marker="o", ls="", mfc=mid, mec="none", ms=np.sqrt(46), label="最大 1/4")]
-ax.legend(handles=handles, loc="upper left", frameon=False, fontsize=9.5, labelcolor="#52514e")
 ax.set_xlabel("居住面积（平方英尺）")
 ax.set_ylabel("成交价（万美元）")
-ax.set_title("一套房一个点，一张图装四列：往右面积大、色深质量高、点大地下室大、圆点有壁炉", loc="left", pad=10)
+ax.set_title("一套房一个点：越往右越贵（面积大），颜色越深越贵（质量好）", loc="left", pad=10)
 style(ax, ygrid=False)
 ax.grid(axis="x", color=GRID, lw=0.7)
 ax.set_axisbelow(True)
