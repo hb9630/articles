@@ -69,19 +69,24 @@ fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
 plt.close(fig)
 
-# ---------- 02 挑列:面积×价格散点,颜色深浅=质量分(三元素) ----------
+# ---------- 02 挑列:三属性散点(x面积,y价格,色=质量,大小=地下室三档) ----------
 from matplotlib.colors import LinearSegmentedColormap
 fig, ax = plt.subplots(figsize=(7.6, 4.6), dpi=150)
 blues_cut = LinearSegmentedColormap.from_list("blues_cut", plt.cm.Blues(np.linspace(0.30, 1.0, 256)))
-sc = ax.scatter(df["GrLivArea"], y / 1e4, c=df["OverallQual"], cmap=blues_cut,
-                s=16, alpha=0.8, lw=0, vmin=1, vmax=10)
+bsmt = df["TotalBsmtSF"].fillna(0)
+tier = pd.qcut(bsmt.rank(method="first"), 3, labels=False)  # 三档:小/中/大
+size = tier.map({0: 14, 1: 26, 2: 48}).values.astype(float)
+order = np.argsort(-size)  # 大点垫底,小点后画少被盖
+sc = ax.scatter(df["GrLivArea"].values[order], y[order] / 1e4, c=df["OverallQual"].values[order],
+                cmap=blues_cut, s=size[order], alpha=0.65, vmin=1, vmax=10,
+                edgecolors="#fcfcfb", linewidths=0.4)
 cb = fig.colorbar(sc, ax=ax, pad=0.02)
 cb.set_label("质量分（1–10）")
 cb.outline.set_visible(False)
 cb.ax.tick_params(color="#898781", labelcolor="#52514e")
 ax.set_xlabel("居住面积（平方英尺）")
 ax.set_ylabel("成交价（万美元）")
-ax.set_title("一套房一个点：越往右越贵（面积大），颜色越深越贵（质量好）", loc="left", pad=10)
+ax.set_title("一套房一个点：往右面积大，颜色深质量高，点大地下室大", loc="left", pad=10)
 style(ax, ygrid=False)
 ax.grid(axis="x", color=GRID, lw=0.7)
 ax.set_axisbelow(True)
