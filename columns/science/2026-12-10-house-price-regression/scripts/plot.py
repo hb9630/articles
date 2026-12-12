@@ -63,7 +63,7 @@ ax.text(mean_v + 1.2, -0.16, "▲ 均值 18.1 万\n(被豪宅尾巴拉高)", ha=
         transform=ax.get_xaxis_transform(), color=ORANGE, fontsize=10.5, linespacing=1.5)
 ax.set_xlabel("成交价(万美元)")
 ax.set_ylabel("套数")
-ax.set_title("1460 套房的成交价分布：一半的房子不到 16.3 万美元", loc="left", pad=10)
+ax.set_title("1460 套房的成交价分布", loc="left", pad=10)
 style(ax)
 fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
@@ -110,8 +110,7 @@ for ax, (lo, hi, lab, qq) in zip(axes, bins):
     ax.set_ylim(0, 80)
     style(ax)
 axes[0].set_ylabel("成交价（万美元）")
-fig.suptitle("三格里的线斜率一模一样，高度一档比一档高：面积每大 1 平方英尺 +56 美元，质量每高 1 分 +32,800",
-             x=0.02, ha="left", fontsize=12)
+fig.suptitle("两列算式：房子按质量分三档，每格一条线", x=0.02, ha="left", fontsize=12)
 fig.tight_layout(rect=(0, 0, 1, 0.90))
 fig.savefig(f"{OUT}/03-area-scatter.png")
 plt.close(fig)
