@@ -63,7 +63,7 @@ ax.text(mean_v + 1.2, -0.16, "▲ 均值 18.1 万\n(被豪宅尾巴拉高)", ha=
         transform=ax.get_xaxis_transform(), color=ORANGE, fontsize=10.5, linespacing=1.5)
 ax.set_xlabel("成交价(万美元)")
 ax.set_ylabel("套数")
-ax.set_title("1460 套房的成交价分布:尾巴拖向右边,均值被拽过中位数", loc="left", pad=10)
+ax.set_title("1460 套房的成交价分布：一半的房子不到 16.3 万美元", loc="left", pad=10)
 style(ax)
 fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
