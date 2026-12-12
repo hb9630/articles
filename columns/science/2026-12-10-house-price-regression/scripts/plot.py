@@ -110,7 +110,7 @@ for ax, (lo, hi, lab, qq) in zip(axes, bins):
     ax.set_ylim(0, 80)
     style(ax)
 axes[0].set_ylabel("成交价（万美元）")
-fig.suptitle("两列算式：房子按质量分三档，每格一条线", x=0.02, ha="left", fontsize=12)
+fig.suptitle("两列算式的预测价与实际成交价", x=0.02, ha="left", fontsize=12)
 fig.tight_layout(rect=(0, 0, 1, 0.90))
 fig.savefig(f"{OUT}/03-area-scatter.png")
 plt.close(fig)
