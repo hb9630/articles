@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470">
+  <rect width="760" height="470" fill="#fcfcfb"/>
+  <!-- 标题 -->
+  <text x="80" y="28" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="bold" fill="#0b0b0b">5 块披萨的直径与价格</text>
+  <!-- 竖直格线（x 刻度处） -->
+  <g stroke="#e1e0d9" stroke-width="1">
+    <line x1="160" y1="46" x2="160" y2="420"/>
+    <line x1="240" y1="46" x2="240" y2="420"/>
+    <line x1="320" y1="46" x2="320" y2="420"/>
+    <line x1="400" y1="46" x2="400" y2="420"/>
+    <line x1="480" y1="46" x2="480" y2="420"/>
+    <line x1="560" y1="46" x2="560" y2="420"/>
+    <line x1="640" y1="46" x2="640" y2="420"/>
+    <line x1="720" y1="46" x2="720" y2="420"/>
+  </g>
+  <!-- 轴 -->
+  <g stroke="#c3c2b7" stroke-width="1.2">
+    <line x1="80" y1="46" x2="80" y2="420"/>
+    <line x1="80" y1="420" x2="720" y2="420"/>
+  </g>
+  <!-- 回归线 w≈0.98 b≈2.0：x=4→(80,330.8)，x=20→(720,93.4) -->
+  <line x1="80" y1="330.8" x2="720" y2="93.4" stroke="#0b0b0b" stroke-width="2"/>
+  <!-- x 刻度值 -->
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#898781" text-anchor="middle">
+    <text x="160" y="442">6</text><text x="240" y="442">8</text><text x="320" y="442">10</text>
+    <text x="400" y="442">12</text><text x="480" y="442">14</text><text x="560" y="442">16</text>
+    <text x="640" y="442">18</text><text x="720" y="442">20</text>
+  </g>
+  <!-- y 刻度值 -->
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#898781" text-anchor="end">
+    <text x="72" y="424">0</text><text x="72" y="348">5</text><text x="72" y="272">10</text>
+    <text x="72" y="196">15</text><text x="72" y="120">20</text><text x="72" y="44">25</text>
+  </g>
+  <!-- 数据点（6,7)(8,9)(10,13)(14,17.5)(18,18) -->
+  <g fill="#3987e5" stroke="#fcfcfb" stroke-width="1.6">
+    <circle cx="160" cy="313.6" r="7"/>
+    <circle cx="240" cy="283.2" r="7"/>
+    <circle cx="320" cy="222.4" r="7"/>
+    <circle cx="480" cy="154" r="7"/>
+    <circle cx="640" cy="146.4" r="7"/>
+  </g>
+  <!-- 轴标签 -->
+  <text x="400" y="464" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" fill="#52514e" text-anchor="middle">直径（英寸）</text>
+  <text x="34" y="230" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90 34 230)">价格（美元）</text>
+</svg>
