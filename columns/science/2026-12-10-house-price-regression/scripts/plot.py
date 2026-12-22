@@ -31,9 +31,9 @@ plt.rcParams.update({
 
 BLUE, ORANGE, MUTED, GRID = "#2a78d6", "#eb6834", "#898781", "#e1e0d9"
 INK, INK2 = "#0b0b0b", "#52514e"
-OUT = "/home/huangbin/articles/columns/science/2026-12-10-house-price-regression/imgs"
+OUT = "imgs"  # 在文章目录下运行
 
-df = pd.read_csv("/tmp/mm-house/train_kaggle.csv", na_values=["?"])
+df = pd.read_csv("data/train.csv", na_values=["?"])
 y = df["SalePrice"].values
 lg = np.log(y)
 
@@ -69,16 +69,12 @@ fig.subplots_adjust(bottom=0.24)
 fig.savefig(f"{OUT}/01-price-hist.png")
 plt.close(fig)
 
-# ---------- 02 挑列:三属性散点(x面积,y价格,色=质量,大小=地下室三档) ----------
+# ---------- 02 挑列:散点(x面积,y价格,色=质量) ----------
 from matplotlib.colors import LinearSegmentedColormap
 fig, ax = plt.subplots(figsize=(7.6, 4.6), dpi=150)
 blues_cut = LinearSegmentedColormap.from_list("blues_cut", plt.cm.Blues(np.linspace(0.30, 1.0, 256)))
-bsmt = df["TotalBsmtSF"].fillna(0)
-tier = pd.qcut(bsmt.rank(method="first"), 3, labels=False)  # 三档:小/中/大
-size = tier.map({0: 14, 1: 26, 2: 48}).values.astype(float)
-order = np.argsort(-size)  # 大点垫底,小点后画少被盖
-sc = ax.scatter(df["GrLivArea"].values[order], y[order] / 1e4, c=df["OverallQual"].values[order],
-                cmap=blues_cut, s=size[order], alpha=0.65, vmin=1, vmax=10,
+sc = ax.scatter(df["GrLivArea"].values, y / 1e4, c=df["OverallQual"].values,
+                cmap=blues_cut, s=12, alpha=0.65, vmin=1, vmax=10,
                 edgecolors="#fcfcfb", linewidths=0.4)
 cb = fig.colorbar(sc, ax=ax, pad=0.02)
 cb.set_label("质量分（1–10）")
@@ -86,9 +82,7 @@ cb.outline.set_visible(False)
 cb.ax.tick_params(color="#898781", labelcolor="#52514e")
 ax.set_xlabel("居住面积（平方英尺）")
 ax.set_ylabel("成交价（万美元）")
-ax.set_title("1460 套房的成交价与面积、质量分、地下室面积的关系", loc="left", pad=10)
-ax.text(0.02, 0.975, "点的大小 = 地下室面积（分三档）", transform=ax.transAxes,
-        ha="left", va="top", color="#52514e", fontsize=9.5)
+ax.set_title("1460 套房的成交价与面积、质量分的关系", loc="left", pad=10)
 style(ax, ygrid=False)
 ax.grid(axis="x", color=GRID, lw=0.7)
 ax.set_axisbelow(True)

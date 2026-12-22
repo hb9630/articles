@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 
 pd.set_option("display.width", 200)
-df = pd.read_csv("/tmp/mm-house/train_kaggle.csv", na_values=["?"])
+df = pd.read_csv("data/train.csv", na_values=["?"])
 y = df["SalePrice"].values
 
 print("=" * 60)
@@ -122,6 +122,13 @@ def p_area_lin(tr, te):
     Xte = np.vstack([np.ones(len(te)), df["GrLivArea"].values[te]]).T
     return np.expm1(Xte @ c)
 
+def p_two_log(tr, te):
+    # 两列算式(质量+面积)的对数域版本:正文「砍到 0.204」的口径
+    Xtr = np.vstack([np.ones(len(tr)), df["OverallQual"].values[tr], df["GrLivArea"].values[tr]]).T
+    c, *_ = np.linalg.lstsq(Xtr, lg[tr], rcond=None)
+    Xte = np.vstack([np.ones(len(te)), df["OverallQual"].values[te], df["GrLivArea"].values[te]]).T
+    return np.exp(Xte @ c)
+
 # 多元线性:长尾数值列 log1p 压尾 + 中位数填充 + 标准化,类别独热,log 目标,岭正则
 num_cols = df.select_dtypes("number").columns.drop(["Id", "SalePrice"])
 cat_cols = [c for c in df.columns if c not in num_cols and c not in ("Id", "SalePrice")]
@@ -157,6 +164,7 @@ for name, fn in [("全猜均值", p_mean), ("全猜中位数", p_median),
                  ("按 OverallQual 分组猜中位数", p_qual),
                  ("质量×面积档 分组中位数", p_qual_area),
                  ("面积一元线性(log-log)", p_area_lin),
+                 ("两列算式(log域)", p_two_log),
                  ("全特征线性回归(log域+岭)", p_linear)]:
     m, s = cv(fn)
     results.append((name, m, s))
@@ -191,3 +199,30 @@ diag = pd.DataFrame({
     "GrLivArea": df.iloc[te0[bad]]["GrLivArea"].values,
 })
 print(diag.to_string(index=False))
+
+print("\nN. 正文补核(面积档表/社区差价/列数账/两列算式)")
+qs = np.percentile(df["GrLivArea"], [25, 50, 75])
+b = np.digitize(df["GrLivArea"], qs)
+print("面积四分档中位价(万):", [round(df["SalePrice"][b == k].median() / 1e4, 1) for k in range(4)])
+nbm = df.groupby("Neighborhood")["SalePrice"].median()
+oth_med = df[df["Neighborhood"] != "StoneBr"]["SalePrice"].median()
+print(f"Veenker 中位 {nbm['Veenker'] / 1e4:.1f} 万 = 全市的 {nbm['Veenker'] / np.median(y):.2f} 倍")
+print(f"StoneBr 中位 {nbm['StoneBr'] / 1e4:.1f} 万 = 非 StoneBr 中位的 {nbm['StoneBr'] / oth_med:.2f} 倍")
+print(f"社区 {df['Neighborhood'].nunique()} / 车库类型 {df['GarageType'].nunique()} / 供暖 {df['Heating'].nunique()}")
+mq, ma = df["OverallQual"].mean(), df["GrLivArea"].mean()
+X2 = np.vstack([np.ones(len(df)), df["OverallQual"], df["GrLivArea"]]).T
+c2, *_ = np.linalg.lstsq(X2, y, rcond=None)
+print(f"两列算式(原始域,中心化): {c2[0] + c2[1] * mq + c2[2] * ma:,.0f} + {c2[1]:,.0f}×(质量−{mq:.1f}) + {c2[2]:.0f}×(面积−{ma:.0f})")
+for i in (0, 1):
+    p2 = c2[0] + c2[1] * df["OverallQual"][i] + c2[2] * df["GrLivArea"][i]
+    print(f"  Id{df['Id'][i]}: 预测 {p2 / 1e4:.1f} 万 实际 {y[i] / 1e4:.2f} 万 差 {(p2 / y[i] - 1) * 100:.1f}%")
+
+print("\nP. 完整模型折外残差前6(正文「错得最惨的五套房」与样例两房口径)")
+oof = np.zeros(len(df))
+for k in range(10):
+    oof[folds[k]] = p_linear(np.setdiff1d(idx, folds[k]), folds[k])
+res = np.abs(np.log1p(oof) - np.log1p(y))
+for i in np.argsort(res)[::-1][:6]:
+    print(f"Id{df['Id'][i]}: {df['Neighborhood'][i]:8s} 面积 {df['GrLivArea'][i]:5d} 质量 {df['OverallQual'][i]:2d} "
+          f"折外预测 {oof[i] / 1e4:5.1f} 万 实际 {y[i] / 1e4:5.1f} 万 条件 {df['SaleCondition'][i]}")
+print(f"样例两房折外差: Id1 {(oof[0] / y[0] - 1) * 100:+.1f}%  Id2 {(oof[1] / y[1] - 1) * 100:+.1f}%")

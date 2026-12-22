@@ -176,26 +176,33 @@ def build():
         page_dir = os.path.join(OUT, slug)
         os.makedirs(page_dir)
 
-        # 只放最终文章：仅拷 imgs/（正文配图与封面），不拷源数据/脚本
+        # 只放最终文章：仅拷 imgs/（正文配图与封面）与 play/（手机互动页），不拷源数据/脚本
         attachments = []
         imgs_src = os.path.join(a["src"], "imgs")
         if os.path.isdir(imgs_src):
             shutil.copytree(imgs_src, os.path.join(page_dir, "imgs"), dirs_exist_ok=True)
+        play_src = os.path.join(a["src"], "play")
+        if os.path.isdir(play_src):
+            shutil.copytree(play_src, os.path.join(page_dir, "play"), dirs_exist_ok=True)
 
-        # 例外：文章自带工具包（如 scripts/lianjia 四件套）打成 zip 挂页面，浏览器直下
-        tool_src = os.path.join(a["src"], "scripts", "lianjia")
-        if os.path.isdir(tool_src):
-            zpath = os.path.join(page_dir, "lianjia-scripts.zip")
-            if os.path.isfile(zpath):
-                os.remove(zpath)
-            import zipfile
-            with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as zf:
-                for root, dirs, files in os.walk(tool_src):
-                    dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git")]
-                    for f in sorted(files):
-                        absf = os.path.join(root, f)
-                        zf.write(absf, os.path.relpath(absf, tool_src))
-            attachments.append(("lianjia-scripts.zip", human_size(os.path.getsize(zpath))))
+        # 例外：文章自带工具包（scripts/ 下任意子目录，如 excel-toolkit）打成 zip 挂页面，浏览器直下
+        scripts_src = os.path.join(a["src"], "scripts")
+        if os.path.isdir(scripts_src):
+            for tool_name in sorted(os.listdir(scripts_src)):
+                tool_src = os.path.join(scripts_src, tool_name)
+                if not os.path.isdir(tool_src):
+                    continue
+                zpath = os.path.join(page_dir, f"{tool_name}.zip")
+                if os.path.isfile(zpath):
+                    os.remove(zpath)
+                import zipfile
+                with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as zf:
+                    for root, dirs, files in os.walk(tool_src):
+                        dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git")]
+                        for f in sorted(files):
+                            absf = os.path.join(root, f)
+                            zf.write(absf, os.path.relpath(absf, tool_src))
+                attachments.append((f"{tool_name}.zip", human_size(os.path.getsize(zpath))))
 
         cover = ""
         ci = str(fm.get("coverImage", ""))
